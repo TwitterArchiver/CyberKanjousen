@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128120966060396545"
+      ]
+    },
+    "author_id": "1918274202580467713",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1537182142450372608",
+          "name": "AI image generation"
+        }
+      }
+    ],
+    "conversation_id": "2128121061254513040",
+    "created_at": "2026-12-02T13:36:14.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T14:36:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128121061254513040"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/SDPP8lQ4Kh",
+          "end": 58,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2128121061254513040/photo/1",
+          "media_key": "3_2128120966060396545",
+          "start": 35,
+          "url": "https://t.co/SDPP8lQ4Kh"
+        },
+        {
+          "display_url": "x.com/BouncerForFeed…",
+          "end": 82,
+          "expanded_url": "https://twitter.com/BouncerForFeed/status/2110659040573559048",
+          "start": 59,
+          "url": "https://t.co/VDo0uPOqTs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128121061254513040",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128120966060396545"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110659040573559048",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "「AI，我是 AI 反对者，帮我写一个去掉 AI 艺术帖子的插件。」 https://t.co/SDPP8lQ4Kh https://t.co/VDo0uPOqTs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2008,
+        "media_key": "3_2128120966060396545",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiavk0XUAESYUl.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128120966060396545"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1537182142450372608",
+              "name": "AI image generation"
+            }
+          }
+        ],
+        "conversation_id": "2128121061254513040",
+        "created_at": "2026-12-02T13:36:14.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T14:36:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128121061254513040"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SDPP8lQ4Kh",
+              "end": 58,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2128121061254513040/photo/1",
+              "media_key": "3_2128120966060396545",
+              "start": 35,
+              "url": "https://t.co/SDPP8lQ4Kh"
+            },
+            {
+              "display_url": "x.com/BouncerForFeed…",
+              "end": 82,
+              "expanded_url": "https://twitter.com/BouncerForFeed/status/2110659040573559048",
+              "start": 59,
+              "url": "https://t.co/VDo0uPOqTs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128121061254513040",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128120966060396545"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110659040573559048",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "「AI，我是 AI 反对者，帮我写一个去掉 AI 艺术帖子的插件。」 https://t.co/SDPP8lQ4Kh https://t.co/VDo0uPOqTs"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2019486063862169600",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1537182142450372608",
+              "name": "AI image generation"
+            }
+          }
+        ],
+        "conversation_id": "2110659040573559048",
+        "created_at": "2026-10-15T09:08:24.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T10:08:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110659040573559048"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110659040573559048",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13760,
+          "impression_count": 69222585,
+          "like_count": 66578,
+          "quote_count": 433,
+          "reply_count": 2229,
+          "retweet_count": 7560
+        },
+        "reply_settings": "everyone",
+        "text": "I can't stand AI art, so I made a plugin that removes it from your feed."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n订阅解锁好友位 + 更多废话\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 55,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 105,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 82,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 133,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 110,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2128121061254513040",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2122676140146118958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27213,
+          "following_count": 905,
+          "like_count": 40916,
+          "listed_count": 41,
+          "media_count": 4365,
+          "tweet_count": 16797
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-05T18:59:39.000Z",
+        "description": "On a mission to fix the Internet.",
+        "id": "2019486063862169600",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125674228880207903",
+        "name": "Bouncer",
+        "pinned_tweet_id": "2106558544917192851",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2019486063862169600/1792535099",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110839265433440256/aKm9toZk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 928,
+          "following_count": 3,
+          "like_count": 193,
+          "listed_count": 5,
+          "media_count": 3,
+          "tweet_count": 153
+        },
+        "url": "",
+        "username": "BouncerForFeed",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

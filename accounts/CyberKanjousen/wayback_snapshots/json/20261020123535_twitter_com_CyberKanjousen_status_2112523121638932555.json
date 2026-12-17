@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112523106426159104"
+      ]
+    },
+    "author_id": "1918274202580467713",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      }
+    ],
+    "conversation_id": "2112523121638932555",
+    "created_at": "2026-10-20T12:35:35.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T13:35:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112523121638932555"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/HT5ogitySt",
+          "end": 168,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2112523121638932555/photo/1",
+          "media_key": "3_2112523106426159104",
+          "start": 145,
+          "url": "https://t.co/HT5ogitySt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112523121638932555",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112523106426159104"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "男生喜欢二次元，等同于女生追星？\n那可差得太远了。\n\n拿二游代入一下。假如你是原神的粉丝，你需要：\n\n加各种粉丝群，并提供自己的账号信息，甚至电话和身份证号码；\n\n每月氪金金额有要求，演唱会必须预定，周边预售起步 10 份（如有购买上限还要开多个号购买）；\n\n禁止粉其他游戏，哪怕是崩铁、 绝区零之类「同一个团的」，因为团的内部也要「比流水」；\n\n必须每天和鸣潮玩家的对线，每天在抖音、Bilibili 给新角色视频点赞评论提供热度，粉头将收集相关截图以核验你的劳动成果。\n---\n和某些追星女比起来，即使是最抽象的二游痴此时也显得格外温良。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "男生喜欢二次元，等同于女生追星？\n那可差得太远了。\n\n拿二游代入一下。假如你是原神的粉丝，你需要：\n\n加各种粉丝群，并提供自己的账号信息，甚至电话和身份证号码；\n\n每月氪金金额有要求，演唱会必须预定，周边预售起步 10 份（如有购买上限还要开多个号购买）；\n\n禁止粉其他游戏，哪怕是崩铁、 https://t.co/HT5ogitySt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1740,
+        "media_key": "3_2112523106426159104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEwkppWAAAc1wt.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112523106426159104"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2112523121638932555",
+        "created_at": "2026-10-20T12:35:35.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T13:35:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112523121638932555"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HT5ogitySt",
+              "end": 168,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2112523121638932555/photo/1",
+              "media_key": "3_2112523106426159104",
+              "start": 145,
+              "url": "https://t.co/HT5ogitySt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112523121638932555",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112523106426159104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "男生喜欢二次元，等同于女生追星？\n那可差得太远了。\n\n拿二游代入一下。假如你是原神的粉丝，你需要：\n\n加各种粉丝群，并提供自己的账号信息，甚至电话和身份证号码；\n\n每月氪金金额有要求，演唱会必须预定，周边预售起步 10 份（如有购买上限还要开多个号购买）；\n\n禁止粉其他游戏，哪怕是崩铁、 绝区零之类「同一个团的」，因为团的内部也要「比流水」；\n\n必须每天和鸣潮玩家的对线，每天在抖音、Bilibili 给新角色视频点赞评论提供热度，粉头将收集相关截图以核验你的劳动成果。\n---\n和某些追星女比起来，即使是最抽象的二游痴此时也显得格外温良。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "男生喜欢二次元，等同于女生追星？\n那可差得太远了。\n\n拿二游代入一下。假如你是原神的粉丝，你需要：\n\n加各种粉丝群，并提供自己的账号信息，甚至电话和身份证号码；\n\n每月氪金金额有要求，演唱会必须预定，周边预售起步 10 份（如有购买上限还要开多个号购买）；\n\n禁止粉其他游戏，哪怕是崩铁、 https://t.co/HT5ogitySt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | CN/EN/JP | まのさば好き | 友跨但永不翻车 | 想当猫猫\n日语号：@NihonKanjousen\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 88,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 65,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2112523121638932555",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1787143538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23108,
+          "following_count": 908,
+          "like_count": 38183,
+          "listed_count": 36,
+          "media_count": 3695,
+          "tweet_count": 15096
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

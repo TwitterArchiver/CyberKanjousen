@@ -1,0 +1,389 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116530332866322433",
+        "3_2116530413002747904",
+        "3_2116530487845859328",
+        "3_2116530506145689601"
+      ]
+    },
+    "author_id": "1918274202580467713",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2116535161101615504",
+    "created_at": "2026-10-31T14:18:00.000Z",
+    "display_text_range": [
+      0,
+      148
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T15:18:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116535161101615504"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/dWGpSkKsf8",
+          "end": 172,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2116535161101615504/photo/1",
+          "media_key": "3_2116530332866322433",
+          "start": 149,
+          "url": "https://t.co/dWGpSkKsf8"
+        },
+        {
+          "display_url": "pic.x.com/dWGpSkKsf8",
+          "end": 172,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2116535161101615504/photo/1",
+          "media_key": "3_2116530413002747904",
+          "start": 149,
+          "url": "https://t.co/dWGpSkKsf8"
+        },
+        {
+          "display_url": "pic.x.com/dWGpSkKsf8",
+          "end": 172,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2116535161101615504/photo/1",
+          "media_key": "3_2116530487845859328",
+          "start": 149,
+          "url": "https://t.co/dWGpSkKsf8"
+        },
+        {
+          "display_url": "pic.x.com/dWGpSkKsf8",
+          "end": 172,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2116535161101615504/photo/1",
+          "media_key": "3_2116530506145689601",
+          "start": 149,
+          "url": "https://t.co/dWGpSkKsf8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116535161101615504",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116530332866322433"
+      },
+      {
+        "media_key": "3_2116530413002747904"
+      },
+      {
+        "media_key": "3_2116530487845859328"
+      },
+      {
+        "media_key": "3_2116530506145689601"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "问：一幅画作，1000 元买入，900 元卖出，然后 800 元买入，请问你是亏了还是赚了？\n\nGrok：亏了 100 元；\nGPT：按画作估值 800 元算，亏了 100 元；\nDeepSeek：未卖出前不能确定；若按画作估值 800 元算，亏了 100 元；\nGemini：赚了 100 元！ https://t.co/dWGpSkKsf8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1630,
+        "media_key": "3_2116530332866322433",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9tH7bWIAEsNN_.jpg",
+        "width": 1088
+      },
+      {
+        "height": 1470,
+        "media_key": "3_2116530413002747904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9tMl9W8AAT5Y1.png",
+        "width": 996
+      },
+      {
+        "height": 1432,
+        "media_key": "3_2116530487845859328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9tQ8xWMAAOOhU.jpg",
+        "width": 996
+      },
+      {
+        "height": 1962,
+        "media_key": "3_2116530506145689601",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9tSA8XcAEF3qr.jpg",
+        "width": 1162
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116530332866322433",
+            "3_2116530413002747904",
+            "3_2116530487845859328",
+            "3_2116530506145689601"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2116535161101615504",
+        "created_at": "2026-10-31T14:18:00.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T15:18:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116535161101615504"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dWGpSkKsf8",
+              "end": 172,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2116535161101615504/photo/1",
+              "media_key": "3_2116530332866322433",
+              "start": 149,
+              "url": "https://t.co/dWGpSkKsf8"
+            },
+            {
+              "display_url": "pic.x.com/dWGpSkKsf8",
+              "end": 172,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2116535161101615504/photo/1",
+              "media_key": "3_2116530413002747904",
+              "start": 149,
+              "url": "https://t.co/dWGpSkKsf8"
+            },
+            {
+              "display_url": "pic.x.com/dWGpSkKsf8",
+              "end": 172,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2116535161101615504/photo/1",
+              "media_key": "3_2116530487845859328",
+              "start": 149,
+              "url": "https://t.co/dWGpSkKsf8"
+            },
+            {
+              "display_url": "pic.x.com/dWGpSkKsf8",
+              "end": 172,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2116535161101615504/photo/1",
+              "media_key": "3_2116530506145689601",
+              "start": 149,
+              "url": "https://t.co/dWGpSkKsf8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116535161101615504",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116530332866322433"
+          },
+          {
+            "media_key": "3_2116530413002747904"
+          },
+          {
+            "media_key": "3_2116530487845859328"
+          },
+          {
+            "media_key": "3_2116530506145689601"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "问：一幅画作，1000 元买入，900 元卖出，然后 800 元买入，请问你是亏了还是赚了？\n\nGrok：亏了 100 元；\nGPT：按画作估值 800 元算，亏了 100 元；\nDeepSeek：未卖出前不能确定；若按画作估值 800 元算，亏了 100 元；\nGemini：赚了 100 元！ https://t.co/dWGpSkKsf8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 猫猫\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 36,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 86,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 63,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 114,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 91,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2116535161101615504",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24528,
+          "following_count": 910,
+          "like_count": 38745,
+          "listed_count": 37,
+          "media_count": 3873,
+          "tweet_count": 15522
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

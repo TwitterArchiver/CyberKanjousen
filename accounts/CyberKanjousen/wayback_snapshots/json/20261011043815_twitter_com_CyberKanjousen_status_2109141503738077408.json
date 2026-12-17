@@ -1,0 +1,438 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109141487480967168"
+      ]
+    },
+    "author_id": "1918274202580467713",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "933033311844286464",
+          "name": "Harry Potter"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "933033311844286464",
+          "name": "Harry Potter"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      }
+    ],
+    "conversation_id": "2109141503738077408",
+    "created_at": "2026-10-11T04:38:15.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T05:38:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109141503738077408"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/yg3BBBZJvn",
+          "end": 39,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2109141503738077408/photo/1",
+          "media_key": "3_2109141487480967168",
+          "start": 16,
+          "url": "https://t.co/yg3BBBZJvn"
+        },
+        {
+          "display_url": "x.com/eric_lostie/st…",
+          "end": 63,
+          "expanded_url": "https://twitter.com/eric_lostie/status/1007755846187659264",
+          "start": 40,
+          "url": "https://t.co/1sEcK7V4Ze"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109141503738077408",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109141487480967168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 5,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1007755846187659264",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你这家伙，到底看到了多远？！🤯 https://t.co/yg3BBBZJvn https://t.co/1sEcK7V4Ze"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1729,
+        "media_key": "3_2109141487480967168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUUtAhZXkAAHai2.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109141487480967168"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "933033311844286464",
+              "name": "Harry Potter"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "933033311844286464",
+              "name": "Harry Potter"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2109141503738077408",
+        "created_at": "2026-10-11T04:38:15.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T05:38:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109141503738077408"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yg3BBBZJvn",
+              "end": 39,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2109141503738077408/photo/1",
+              "media_key": "3_2109141487480967168",
+              "start": 16,
+              "url": "https://t.co/yg3BBBZJvn"
+            },
+            {
+              "display_url": "x.com/eric_lostie/st…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/eric_lostie/status/1007755846187659264",
+              "start": 40,
+              "url": "https://t.co/1sEcK7V4Ze"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109141503738077408",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109141487480967168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1007755846187659264",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你这家伙，到底看到了多远？！🤯 https://t.co/yg3BBBZJvn https://t.co/1sEcK7V4Ze"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3762799403",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "933033311844286464",
+              "name": "Harry Potter"
+            }
+          }
+        ],
+        "conversation_id": "1007755846187659264",
+        "created_at": "2018-06-15T22:44:51.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2018-06-15T23:14:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1007755846187659264"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1007755846187659264",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4241,
+          "impression_count": 0,
+          "like_count": 29690,
+          "quote_count": 671,
+          "reply_count": 846,
+          "retweet_count": 2655
+        },
+        "reply_settings": "everyone",
+        "text": "Harry Potter hubiera sido mil veces mejor si Malfoy fuera una chica  tsundere y el principal interés amoroso de Harry a lo largo de la  historia."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | CN/EN/JP | まのさば好き | 友跨但永不翻车 | 想当猫猫\n日语号：@NihonKanjousen\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 88,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 65,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2109141503738077408",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1787143538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22307,
+          "following_count": 899,
+          "like_count": 37616,
+          "listed_count": 33,
+          "media_count": 3530,
+          "tweet_count": 14710
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-09-24T18:27:22.000Z",
+        "description": "Creador de fanjuegos de Pokémon y streamer.\n\nDescargas de todos mis juegos: https://t.co/Jv0d3zjzZU\n\nNegocios: ericlostie2093@gmail.com",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "lostiefangames.blogspot.com",
+                "end": 99,
+                "expanded_url": "http://lostiefangames.blogspot.com",
+                "start": 76,
+                "url": "https://t.co/Jv0d3zjzZU"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "twitch.tv/ericlostie",
+                "end": 23,
+                "expanded_url": "https://www.twitch.tv/ericlostie",
+                "start": 0,
+                "url": "https://t.co/ekaooyghkV"
+              }
+            ]
+          }
+        },
+        "id": "3762799403",
+        "is_identity_verified": false,
+        "location": "Contacto: ericlostie2093@gmail",
+        "most_recent_tweet_id": "2109063455332307189",
+        "name": "EricLostie",
+        "pinned_tweet_id": "2021948272802157032",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3762799403/1659437282",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063986901841776640/cqRRUt88_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 160006,
+          "following_count": 1009,
+          "like_count": 6312,
+          "listed_count": 172,
+          "media_count": 7515,
+          "tweet_count": 36362
+        },
+        "url": "https://t.co/ekaooyghkV",
+        "username": "Eric_Lostie",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

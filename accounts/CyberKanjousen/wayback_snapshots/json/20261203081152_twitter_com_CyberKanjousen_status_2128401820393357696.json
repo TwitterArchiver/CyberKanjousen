@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1918274202580467713",
+    "conversation_id": "2128321685216743791",
+    "created_at": "2026-12-03T08:11:52.000Z",
+    "display_text_range": [
+      28,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T09:11:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128401820393357696"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1346346999516332032",
+          "start": 0,
+          "username": "ekinet_de_5489"
+        },
+        {
+          "end": 27,
+          "id": "1565881978062118913",
+          "start": 16,
+          "username": "Espania_CN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128401820393357696",
+    "in_reply_to_user_id": "1346346999516332032",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128321685216743791",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ekinet_de_5489 @Espania_CN 《下北泽国移民管理》"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 580,
+        "media_key": "3_2128321681353854976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYlRSvjb0AAzr_x.jpg",
+        "width": 1220
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1918274202580467713",
+        "conversation_id": "2128321685216743791",
+        "created_at": "2026-12-03T08:11:52.000Z",
+        "display_text_range": [
+          28,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T09:11:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128401820393357696"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1346346999516332032",
+              "start": 0,
+              "username": "ekinet_de_5489"
+            },
+            {
+              "end": 27,
+              "id": "1565881978062118913",
+              "start": 16,
+              "username": "Espania_CN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128401820393357696",
+        "in_reply_to_user_id": "1346346999516332032",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128321685216743791",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ekinet_de_5489 @Espania_CN 《下北泽国移民管理》"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128321681353854976"
+          ]
+        },
+        "author_id": "1346346999516332032",
+        "conversation_id": "2128321685216743791",
+        "created_at": "2026-12-03T02:53:26.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T03:53:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128321685216743791"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1FKQJ3tzf5",
+              "end": 40,
+              "expanded_url": "https://x.com/ekinet_de_5489/status/2128321685216743791/photo/1",
+              "media_key": "3_2128321681353854976",
+              "start": 17,
+              "url": "https://t.co/1FKQJ3tzf5"
+            },
+            {
+              "display_url": "x.com/47news_officia…",
+              "end": 64,
+              "expanded_url": "https://twitter.com/47news_official/status/2127674231991476247",
+              "start": 41,
+              "url": "https://t.co/hC2NNRWX47"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128321685216743791",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128321681353854976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 160,
+          "impression_count": 132207,
+          "like_count": 2628,
+          "quote_count": 20,
+          "reply_count": 14,
+          "retweet_count": 196
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127674231991476247",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "中国ビザ免除2年間延長でいまこれ https://t.co/1FKQJ3tzf5 https://t.co/hC2NNRWX47"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n订阅解锁好友位 + 更多废话\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 55,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 105,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 82,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 133,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 110,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2128401820393357696",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2122676140146118958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27232,
+          "following_count": 906,
+          "like_count": 40983,
+          "listed_count": 41,
+          "media_count": 4375,
+          "tweet_count": 16820
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-05T06:45:47.000Z",
+        "description": "限りなく女子大學に近い大学に通う男性 \n戦史研、ジャリ研\n🇨🇳🇭🇰🇹🇼🇰🇷🇺🇿🇻🇳🇱🇦🇹🇭🇲🇾🇸🇬",
+        "id": "1346346999516332032",
+        "is_identity_verified": false,
+        "location": "北東京県",
+        "most_recent_tweet_id": "2128398231960949130",
+        "name": "㗂噲公民(ぐっちー)🇬🇵",
+        "pinned_tweet_id": "2128352017265672350",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1346346999516332032/1790891011",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127922480400707584/p6P5Gc3b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 482,
+          "like_count": 9545,
+          "listed_count": 3,
+          "media_count": 771,
+          "tweet_count": 3766
+        },
+        "url": "",
+        "username": "ekinet_de_5489",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-03T01:59:20.000Z",
+        "description": "中国大陸出身です\n雑多垢：アニメ/マンガ/ゲーム/ラノベ/政治歴史と人文地理/欧州と亚州の言語と文化が大好きです(英語、日本語、韓国語、ベトナム語、スペイン語勉強中)\n【日本が好きです/한국을 좋아해요 /Thích Việt Nam/香港•マカオ•台湾友好】",
+        "id": "1565881978062118913",
+        "is_identity_verified": false,
+        "location": "People's Republic of China🇨🇳",
+        "most_recent_tweet_id": "2128400967972556937",
+        "name": "Espania",
+        "pinned_tweet_id": "1946929246875840944",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1565881978062118913/1736601324",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007398324769595393/jS71Fby2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3157,
+          "following_count": 5219,
+          "like_count": 158922,
+          "listed_count": 13,
+          "media_count": 243,
+          "tweet_count": 44524
+        },
+        "url": "",
+        "username": "Espania_CN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115756283089326080"
+      ]
+    },
+    "author_id": "1918274202580467713",
+    "conversation_id": "2115756724619714968",
+    "created_at": "2026-10-29T10:44:46.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T11:44:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115756724619714968"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/xoDvbCx2I9",
+          "end": 140,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2115756724619714968/photo/1",
+          "media_key": "3_2115756283089326080",
+          "start": 117,
+          "url": "https://t.co/xoDvbCx2I9"
+        },
+        {
+          "display_url": "x.com/kgyygkajxq/sta…",
+          "end": 164,
+          "expanded_url": "https://twitter.com/kgyygkajxq/status/2115458391321776234",
+          "start": 141,
+          "url": "https://t.co/Q5AxwJRmtI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115756724619714968",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115756283089326080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115458391321776234",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "推特上怎么又有人传播谣言了😓\n\n1. 现代医疗使用的注射器，绝大多数都具有自毁设计，使用一次后针头就会回缩或锁死，从而无法进行第二次抽吸或注射。何来「共用针头」一说？\n\n2. 这不是疫情期间的封校事件吗？怎么今天又被人拿出来翻炒了？ https://t.co/xoDvbCx2I9 https://t.co/Q5AxwJRmtI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1176,
+        "media_key": "3_2115756283089326080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVytITTXEAAkgod.jpg",
+        "width": 722
+      },
+      {
+        "duration_ms": 145906,
+        "height": 960,
+        "media_key": "13_2115457011538362369",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115457011538362369/img/jGmX56lgpCPeCsVV.jpg",
+        "public_metrics": {
+          "view_count": 558761
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115457011538362369/vid/avc1/320x564/yXDi38B6T7Wtfti4.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115457011538362369/vid/avc1/480x846/DJFzpZW8-Gy0pceQ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115457011538362369/vid/avc1/544x960/VqqNfY1cjPlW4jwo.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115457011538362369/pl/qwciuFGJYVC6lp3K.m3u8?v=cfc"
+          }
+        ],
+        "width": 544
+      },
+      {
+        "duration_ms": 9752,
+        "height": 1280,
+        "media_key": "13_2115457213615747072",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115457213615747072/img/FfiBtYlXI0GqSlmO.jpg",
+        "public_metrics": {
+          "view_count": 67422
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115457213615747072/vid/avc1/320x568/GSBlts3qh-akPyRo.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115457213615747072/vid/avc1/480x852/j8j96z9RsatK-v96.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115457213615747072/vid/avc1/720x1280/0Mb0xaS3oh6vrBJz.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115457213615747072/pl/M0tpclqBNWUq3XQK.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115756283089326080"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "conversation_id": "2115756724619714968",
+        "created_at": "2026-10-29T10:44:46.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T11:44:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115756724619714968"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xoDvbCx2I9",
+              "end": 140,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2115756724619714968/photo/1",
+              "media_key": "3_2115756283089326080",
+              "start": 117,
+              "url": "https://t.co/xoDvbCx2I9"
+            },
+            {
+              "display_url": "x.com/kgyygkajxq/sta…",
+              "end": 164,
+              "expanded_url": "https://twitter.com/kgyygkajxq/status/2115458391321776234",
+              "start": 141,
+              "url": "https://t.co/Q5AxwJRmtI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115756724619714968",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115756283089326080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115458391321776234",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "推特上怎么又有人传播谣言了😓\n\n1. 现代医疗使用的注射器，绝大多数都具有自毁设计，使用一次后针头就会回缩或锁死，从而无法进行第二次抽吸或注射。何来「共用针头」一说？\n\n2. 这不是疫情期间的封校事件吗？怎么今天又被人拿出来翻炒了？ https://t.co/xoDvbCx2I9 https://t.co/Q5AxwJRmtI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115457011538362369",
+            "13_2115457213615747072"
+          ]
+        },
+        "author_id": "2103738796953280512",
+        "conversation_id": "2115458391321776234",
+        "created_at": "2026-10-28T14:59:18.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T15:59:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115458391321776234"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WVVDiYosPe",
+              "end": 107,
+              "expanded_url": "https://x.com/kgyygkajxq/status/2115458391321776234/video/1",
+              "media_key": "13_2115457011538362369",
+              "start": 84,
+              "url": "https://t.co/WVVDiYosPe"
+            },
+            {
+              "display_url": "pic.x.com/WVVDiYosPe",
+              "end": 107,
+              "expanded_url": "https://x.com/kgyygkajxq/status/2115458391321776234/video/1",
+              "media_key": "13_2115457213615747072",
+              "start": 84,
+              "url": "https://t.co/WVVDiYosPe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115458391321776234",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2115457011538362369"
+          },
+          {
+            "media_key": "13_2115457213615747072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1138,
+          "impression_count": 855005,
+          "like_count": 5032,
+          "quote_count": 53,
+          "reply_count": 362,
+          "retweet_count": 457
+        },
+        "reply_settings": "everyone",
+        "text": "辽宁省沈阳市康平县高级中学在做肺结核筛查ppd的时候 针头混用 十几个人共用一个针头 且高一年部有艾滋梅毒学生 政府大门都让砸了 请大家在墙内外帮忙转发 让更多人知道 https://t.co/WVVDiYosPe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 猫猫\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 36,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 86,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 63,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 114,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 91,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2115756724619714968",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24248,
+          "following_count": 909,
+          "like_count": 38589,
+          "listed_count": 37,
+          "media_count": 3837,
+          "tweet_count": 15415
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-26T06:50:46.000Z",
+        "description": "",
+        "id": "2103738796953280512",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115704693808935086",
+        "name": "cccc02",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 121,
+          "following_count": 3,
+          "like_count": 13,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 13
+        },
+        "url": "",
+        "username": "kgyygkajxq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

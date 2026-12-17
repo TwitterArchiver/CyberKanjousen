@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1918274202580467713",
+    "conversation_id": "2108722933573333299",
+    "created_at": "2026-10-10T08:04:03.000Z",
+    "display_text_range": [
+      10,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T09:04:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108830908866265120"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2076607397431496704",
+          "start": 0,
+          "username": "Rurikave"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108830908866265120",
+    "in_reply_to_user_id": "2076607397431496704",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108794574403670266",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rurikave 環状線全年无休……😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1918274202580467713",
+        "conversation_id": "2108722933573333299",
+        "created_at": "2026-10-10T08:04:03.000Z",
+        "display_text_range": [
+          10,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T09:04:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108830908866265120"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2076607397431496704",
+              "start": 0,
+              "username": "Rurikave"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108830908866265120",
+        "in_reply_to_user_id": "2076607397431496704",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108794574403670266",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rurikave 環状線全年无休……😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2076607397431496704",
+        "conversation_id": "2108722933573333299",
+        "created_at": "2026-10-10T05:39:40.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T06:39:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108794574403670266"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1918274202580467713",
+              "start": 0,
+              "username": "CyberKanjousen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108794574403670266",
+        "in_reply_to_user_id": "1918274202580467713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108722933573333299",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CyberKanjousen 对于環状線不是好事吗😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | CN/EN/JP | まのさば好き | 友跨但永不翻车 | 想当猫猫\n日语号：@NihonKanjousen\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 88,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 65,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2108830908866265120",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1787143538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22228,
+          "following_count": 898,
+          "like_count": 37580,
+          "listed_count": 34,
+          "media_count": 3517,
+          "tweet_count": 14688
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-13T10:00:21.000Z",
+        "description": "簡/繁(en废物|不见证|友跨兼科技爱好者|欢迎找我聊天|喜欢二次元、galgame、BA、魔裁|朋友@kusuriawa和....|喜欢日常骚扰@CyberKanjousen😋\n私は誰ですか？\n可以關注我嗎🥺",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 51,
+                "username": "kusuriawa"
+              },
+              {
+                "end": 88,
+                "start": 73,
+                "username": "CyberKanjousen"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/NekomotoKanjou…",
+                "end": 23,
+                "expanded_url": "https://t.me/NekomotoKanjousen",
+                "start": 0,
+                "url": "https://t.co/Yj3Oiyys6F"
+              }
+            ]
+          }
+        },
+        "id": "2076607397431496704",
+        "is_identity_verified": false,
+        "location": "HN「生灵何本，命属负熵」",
+        "most_recent_tweet_id": "2108830896505942419",
+        "name": "𝑁𝑎𝑡𝑠𝑢",
+        "pinned_tweet_id": "2107609136045470018",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076607397431496704/1791188767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106935908817899520/1KAghCSd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 731,
+          "following_count": 400,
+          "like_count": 1917,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 1532
+        },
+        "url": "https://t.co/Yj3Oiyys6F",
+        "username": "Rurikave",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

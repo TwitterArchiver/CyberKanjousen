@@ -1,0 +1,732 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113472487371444229",
+        "3_2113472488285814784"
+      ]
+    },
+    "author_id": "1918274202580467713",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1303989823011606528",
+          "name": "Tech events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "10024011738",
+          "name": "Apple - iPhone"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Mobile",
+          "id": "848985956778561538",
+          "name": "Mobile"
+        }
+      }
+    ],
+    "conversation_id": "2113477512864936019",
+    "created_at": "2026-10-23T03:48:00.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T04:48:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113477512864936019"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/1piKYBd0PO",
+          "end": 76,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2113477512864936019/photo/1",
+          "media_key": "3_2113472487371444229",
+          "start": 53,
+          "url": "https://t.co/1piKYBd0PO"
+        },
+        {
+          "display_url": "pic.x.com/1piKYBd0PO",
+          "end": 76,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2113477512864936019/photo/1",
+          "media_key": "3_2113472488285814784",
+          "start": 53,
+          "url": "https://t.co/1piKYBd0PO"
+        },
+        {
+          "display_url": "x.com/mediastorm_en/…",
+          "end": 100,
+          "expanded_url": "https://twitter.com/mediastorm_en/status/2113263456090763450",
+          "start": 77,
+          "url": "https://t.co/f3s0O97osK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113477512864936019",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "alt_text": "「这个推文无法显示。」",
+        "media_key": "3_2113472487371444229"
+      },
+      {
+        "media_key": "3_2113472488285814784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113263456090763450",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "以防你不知道\n影视飓风 TIM 的 iPhone 抽奖推文，\n现在已经被 shadowban（限流）了： https://t.co/1piKYBd0PO https://t.co/f3s0O97osK"
+  },
+  "includes": {
+    "media": [
+      {
+        "alt_text": "「这个推文无法显示。」",
+        "height": 1884,
+        "media_key": "3_2113472487371444229",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVSQB5RWEAUdDxU.jpg",
+        "width": 1179
+      },
+      {
+        "height": 2014,
+        "media_key": "3_2113472488285814784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVSQB8rWQAAnTNd.jpg",
+        "width": 1179
+      },
+      {
+        "duration_ms": 31188,
+        "height": 1080,
+        "media_key": "13_2113263022731042817",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113263022731042817/img/WWIB923itkZUSuLz.jpg",
+        "public_metrics": {
+          "view_count": 598964
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113263022731042817/vid/avc1/640x360/iEhpgvqrs72oSZ1N.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113263022731042817/pl/8DyjCoor_FaWJFnj.m3u8?v=b36"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113263022731042817/vid/avc1/1280x720/1iCteXxNPPk5RK6W.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113263022731042817/vid/avc1/1920x1080/bB4ggcqychYMO54l.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113263022731042817/vid/avc1/480x270/4nXVrI_fCglePR8W.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113472487371444229",
+            "3_2113472488285814784"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10024011738",
+              "name": "Apple - iPhone"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          }
+        ],
+        "conversation_id": "2113477512864936019",
+        "created_at": "2026-10-23T03:48:00.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T04:48:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113477512864936019"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1piKYBd0PO",
+              "end": 76,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2113477512864936019/photo/1",
+              "media_key": "3_2113472487371444229",
+              "start": 53,
+              "url": "https://t.co/1piKYBd0PO"
+            },
+            {
+              "display_url": "pic.x.com/1piKYBd0PO",
+              "end": 76,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2113477512864936019/photo/1",
+              "media_key": "3_2113472488285814784",
+              "start": 53,
+              "url": "https://t.co/1piKYBd0PO"
+            },
+            {
+              "display_url": "x.com/mediastorm_en/…",
+              "end": 100,
+              "expanded_url": "https://twitter.com/mediastorm_en/status/2113263456090763450",
+              "start": 77,
+              "url": "https://t.co/f3s0O97osK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113477512864936019",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "alt_text": "「这个推文无法显示。」",
+            "media_key": "3_2113472487371444229"
+          },
+          {
+            "media_key": "3_2113472488285814784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113263456090763450",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "以防你不知道\n影视飓风 TIM 的 iPhone 抽奖推文，\n现在已经被 shadowban（限流）了： https://t.co/1piKYBd0PO https://t.co/f3s0O97osK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113263022731042817"
+          ]
+        },
+        "author_id": "2034172652093583360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10024011738",
+              "name": "Apple - iPhone"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          }
+        ],
+        "conversation_id": "2113263456090763450",
+        "created_at": "2026-10-22T13:37:25.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T14:37:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113263456090763450"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NPnRfONafs",
+              "end": 93,
+              "expanded_url": "https://x.com/mediastorm_en/status/2113263456090763450/video/1",
+              "media_key": "13_2113263022731042817",
+              "start": 70,
+              "url": "https://t.co/NPnRfONafs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113263456090763450",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2113263022731042817"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7697,
+          "impression_count": 1216811,
+          "like_count": 52695,
+          "quote_count": 2834,
+          "reply_count": 32775,
+          "retweet_count": 31436
+        },
+        "reply_settings": "everyone",
+        "text": "My iPhone Duo video went viral, so I'm giving away 100 iPhones on X 😛 https://t.co/NPnRfONafs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | CN/EN/JP | まのさば好き | 友跨但永不翻车 | 想当猫猫\n日语号：@NihonKanjousen\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 88,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 65,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2113477512864936019",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1787143538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23507,
+          "following_count": 908,
+          "like_count": 38270,
+          "listed_count": 37,
+          "media_count": 3732,
+          "tweet_count": 15186
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-18T07:43:17.000Z",
+        "description": "Hi I'm Tim—from China with love, chasing crazy adventures to brighten your day!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@MediaStorm_en",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@MediaStorm_en",
+                "start": 0,
+                "url": "https://t.co/7GZno7twaP"
+              }
+            ]
+          }
+        },
+        "id": "2034172652093583360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113263456090763450",
+        "name": "Tim Pan",
+        "pinned_tweet_id": "2113263456090763450",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034172652093583360/1792387660",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112053036399112192/w4Gbwc4e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 146584,
+          "following_count": 0,
+          "like_count": 0,
+          "listed_count": 132,
+          "media_count": 4,
+          "tweet_count": 4
+        },
+        "url": "https://t.co/7GZno7twaP",
+        "username": "mediastorm_en",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

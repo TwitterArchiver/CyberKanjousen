@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1918274202580467713",
+    "conversation_id": "2121144051521208411",
+    "created_at": "2026-11-13T08:22:38.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T09:22:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121156771918086428"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2108912397310373888",
+          "start": 0,
+          "username": "IntimacyLabX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121156771918086428",
+    "in_reply_to_user_id": "2108912397310373888",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121150750311235758",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IntimacyLabX （暴论）（悲）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1918274202580467713",
+        "conversation_id": "2121144051521208411",
+        "created_at": "2026-11-13T08:22:38.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T09:22:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121156771918086428"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2108912397310373888",
+              "start": 0,
+              "username": "IntimacyLabX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121156771918086428",
+        "in_reply_to_user_id": "2108912397310373888",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121150750311235758",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IntimacyLabX （暴论）（悲）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2108912397310373888",
+        "conversation_id": "2121144051521208411",
+        "created_at": "2026-11-13T07:58:42.000Z",
+        "display_text_range": [
+          16,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T08:58:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121150750311235758"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1918274202580467713",
+              "start": 0,
+              "username": "CyberKanjousen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121150750311235758",
+        "in_reply_to_user_id": "1918274202580467713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 150,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121144051521208411",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CyberKanjousen 推特禁止抛粪（恼）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 40,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 90,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 67,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 118,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 95,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2121156771918086428",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25726,
+          "following_count": 912,
+          "like_count": 39526,
+          "listed_count": 40,
+          "media_count": 4072,
+          "tweet_count": 16018
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-10T13:29:12.000Z",
+        "description": "无聊的碎碎念，谢谢你的关注，点赞和回复",
+        "id": "2108912397310373888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121156461594296529",
+        "name": "弱智吧太守",
+        "pinned_tweet_id": "2110920215764853006",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108912397310373888/1792207328",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109933430259761152/1R8NQEej_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1538,
+          "following_count": 2028,
+          "like_count": 2451,
+          "listed_count": 0,
+          "media_count": 142,
+          "tweet_count": 2790
+        },
+        "url": "",
+        "username": "IntimacyLabX",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

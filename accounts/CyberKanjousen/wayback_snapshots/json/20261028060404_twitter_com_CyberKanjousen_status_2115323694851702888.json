@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1918274202580467713",
+    "conversation_id": "2115268564521255089",
+    "created_at": "2026-10-28T06:04:04.000Z",
+    "display_text_range": [
+      9,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T07:04:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115323694851702888"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1091613022043295744",
+          "start": 0,
+          "username": "KAdA_tw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115323694851702888",
+    "in_reply_to_user_id": "1091613022043295744",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115310062600437970",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KAdA_tw 「我们要做拯救世界的模型」"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1918274202580467713",
+        "conversation_id": "2115268564521255089",
+        "created_at": "2026-10-28T06:04:04.000Z",
+        "display_text_range": [
+          9,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T07:04:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115323694851702888"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1091613022043295744",
+              "start": 0,
+              "username": "KAdA_tw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115323694851702888",
+        "in_reply_to_user_id": "1091613022043295744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115310062600437970",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KAdA_tw 「我们要做拯救世界的模型」"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1091613022043295744",
+        "conversation_id": "2115268564521255089",
+        "created_at": "2026-10-28T05:09:54.000Z",
+        "display_text_range": [
+          16,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T06:09:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115310062600437970"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1918274202580467713",
+              "start": 0,
+              "username": "CyberKanjousen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115310062600437970",
+        "in_reply_to_user_id": "1918274202580467713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 500,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115268564521255089",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CyberKanjousen 不是說不能踩，但你至少東西先出來吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 猫猫\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 36,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 86,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 63,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 114,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 91,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2115323694851702888",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24138,
+          "following_count": 911,
+          "like_count": 38543,
+          "listed_count": 37,
+          "media_count": 3818,
+          "tweet_count": 15370
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-02-02T08:23:20.000Z",
+        "description": "I'am  from Taiwan i like yuri and dragon\nFB:https://t.co/BzMnfPBnrT\nPIXIV: https://t.co/54tUHyF1oA",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "facebook.com/BlackEngle99/",
+                "end": 67,
+                "expanded_url": "https://www.facebook.com/BlackEngle99/",
+                "start": 44,
+                "url": "https://t.co/BzMnfPBnrT"
+              },
+              {
+                "display_url": "pixiv.net/users/16770937",
+                "end": 98,
+                "expanded_url": "http://pixiv.net/users/16770937",
+                "start": 75,
+                "url": "https://t.co/54tUHyF1oA"
+              }
+            ]
+          }
+        },
+        "id": "1091613022043295744",
+        "is_identity_verified": false,
+        "location": "TAIWAN",
+        "most_recent_tweet_id": "2115310062600437970",
+        "name": "wikky",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1091613022043295744/1651141911",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1519562962683318273/VLWZ3jIS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7360,
+          "following_count": 125,
+          "like_count": 286,
+          "listed_count": 28,
+          "media_count": 74,
+          "tweet_count": 471
+        },
+        "url": "",
+        "username": "KAdA_tw",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

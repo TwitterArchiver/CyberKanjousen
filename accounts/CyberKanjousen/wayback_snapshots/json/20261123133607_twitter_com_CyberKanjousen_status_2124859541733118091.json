@@ -1,0 +1,684 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124808963040686080"
+      ],
+      "media_source_tweet_id": [
+        "2124810507349811222"
+      ]
+    },
+    "author_id": "1918274202580467713",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2124859541733118091",
+    "created_at": "2026-11-23T13:36:07.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T14:36:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124859541733118091"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1902568136450424832",
+          "start": 3,
+          "username": "aoim33"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BHRLCnwEkn",
+          "end": 75,
+          "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/1",
+          "media_key": "3_2124808963040686080",
+          "start": 52,
+          "url": "https://t.co/BHRLCnwEkn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124859541733118091",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124808963040686080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124810507349811222",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aoim33: 上海轨道交通票价新政策将于今年 12 月 1 日开始实施，具体政策如下图组所示 https://t.co/BHRLCnwEkn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1278,
+        "media_key": "3_2124808963040686080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzWfoGbMAAGzf-.jpg",
+        "width": 920
+      },
+      {
+        "height": 1056,
+        "media_key": "3_2124809102375407616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzWnvKaUAAwgvc.jpg",
+        "width": 960
+      },
+      {
+        "height": 1209,
+        "media_key": "3_2124809137515307008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzWpyEaoAAoJ-T.jpg",
+        "width": 819
+      },
+      {
+        "height": 1488,
+        "media_key": "3_2124809241311731713",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzWv0vaYAEZxBp.jpg",
+        "width": 915
+      },
+      {
+        "height": 1320,
+        "media_key": "3_2124809280486543360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzWyGrakAAFHGg.jpg",
+        "width": 899
+      },
+      {
+        "height": 1083,
+        "media_key": "3_2124809503711596544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzW_GQakAA3JsG.jpg",
+        "width": 924
+      },
+      {
+        "height": 594,
+        "media_key": "3_2124809601296355328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzXExyb0AAnBBP.jpg",
+        "width": 954
+      },
+      {
+        "height": 1473,
+        "media_key": "3_2124809601409531904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzXEyNawAAZxfT.jpg",
+        "width": 944
+      },
+      {
+        "height": 498,
+        "media_key": "3_2124809601392820224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzXEyJbwAAoMIF.jpg",
+        "width": 923
+      },
+      {
+        "height": 1494,
+        "media_key": "3_2124809601384361984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzXEyHasAAwVNJ.jpg",
+        "width": 957
+      },
+      {
+        "height": 1457,
+        "media_key": "3_2124809601405374464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzXEyMbUAANT5l.jpg",
+        "width": 951
+      },
+      {
+        "height": 1452,
+        "media_key": "3_2124809601375932416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzXEyFaEAAKogo.jpg",
+        "width": 954
+      },
+      {
+        "height": 1503,
+        "media_key": "3_2124809601308856320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzXEx1akAAywWX.jpg",
+        "width": 915
+      },
+      {
+        "height": 1521,
+        "media_key": "3_2124809864480501760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzXUGObMAATifi.jpg",
+        "width": 924
+      },
+      {
+        "height": 1419,
+        "media_key": "3_2124809864472125440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzXUGMbYAAI2Be.jpg",
+        "width": 954
+      },
+      {
+        "height": 1236,
+        "media_key": "3_2124809864568512512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzXUGjaIAA9FVP.jpg",
+        "width": 1053
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124808963040686080"
+          ],
+          "media_source_tweet_id": [
+            "2124810507349811222"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124859541733118091",
+        "created_at": "2026-11-23T13:36:07.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T14:36:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124859541733118091"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1902568136450424832",
+              "start": 3,
+              "username": "aoim33"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 75,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/1",
+              "media_key": "3_2124808963040686080",
+              "start": 52,
+              "url": "https://t.co/BHRLCnwEkn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124859541733118091",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124808963040686080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124810507349811222",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aoim33: 上海轨道交通票价新政策将于今年 12 月 1 日开始实施，具体政策如下图组所示 https://t.co/BHRLCnwEkn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124808963040686080",
+            "3_2124809102375407616",
+            "3_2124809137515307008",
+            "3_2124809241311731713",
+            "3_2124809280486543360",
+            "3_2124809503711596544",
+            "3_2124809601296355328",
+            "3_2124809601409531904",
+            "3_2124809601392820224",
+            "3_2124809601384361984",
+            "3_2124809601405374464",
+            "3_2124809601375932416",
+            "3_2124809601308856320",
+            "3_2124809864480501760",
+            "3_2124809864472125440",
+            "3_2124809864568512512"
+          ]
+        },
+        "author_id": "1902568136450424832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124810507349811222",
+        "created_at": "2026-11-23T10:21:16.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:21:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124810507349811222"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/1",
+              "media_key": "3_2124808963040686080",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/2",
+              "media_key": "3_2124809102375407616",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/3",
+              "media_key": "3_2124809137515307008",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/4",
+              "media_key": "3_2124809241311731713",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/5",
+              "media_key": "3_2124809280486543360",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/6",
+              "media_key": "3_2124809503711596544",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/7",
+              "media_key": "3_2124809601296355328",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/8",
+              "media_key": "3_2124809601409531904",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/9",
+              "media_key": "3_2124809601392820224",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/10",
+              "media_key": "3_2124809601384361984",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/11",
+              "media_key": "3_2124809601405374464",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/12",
+              "media_key": "3_2124809601375932416",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/13",
+              "media_key": "3_2124809601308856320",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/14",
+              "media_key": "3_2124809864480501760",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/15",
+              "media_key": "3_2124809864472125440",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            },
+            {
+              "display_url": "pic.x.com/BHRLCnwEkn",
+              "end": 63,
+              "expanded_url": "https://x.com/aoim33/status/2124810507349811222/photo/16",
+              "media_key": "3_2124809864568512512",
+              "start": 40,
+              "url": "https://t.co/BHRLCnwEkn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124810507349811222",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124808963040686080"
+          },
+          {
+            "media_key": "3_2124809102375407616"
+          },
+          {
+            "media_key": "3_2124809137515307008"
+          },
+          {
+            "media_key": "3_2124809241311731713"
+          },
+          {
+            "media_key": "3_2124809280486543360"
+          },
+          {
+            "media_key": "3_2124809503711596544"
+          },
+          {
+            "media_key": "3_2124809601296355328"
+          },
+          {
+            "media_key": "3_2124809601409531904"
+          },
+          {
+            "media_key": "3_2124809601392820224"
+          },
+          {
+            "media_key": "3_2124809601384361984"
+          },
+          {
+            "media_key": "3_2124809601405374464"
+          },
+          {
+            "media_key": "3_2124809601375932416"
+          },
+          {
+            "media_key": "3_2124809601308856320"
+          },
+          {
+            "media_key": "3_2124809864480501760"
+          },
+          {
+            "media_key": "3_2124809864472125440"
+          },
+          {
+            "media_key": "3_2124809864568512512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 202,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "上海轨道交通票价新政策将于今年 12 月 1 日开始实施，具体政策如下图组所示 https://t.co/BHRLCnwEkn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n订阅解锁好友位 + 更多废话\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 55,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 105,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 82,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 133,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 110,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2124859541733118091",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2122676140146118958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26644,
+          "following_count": 909,
+          "like_count": 40339,
+          "listed_count": 40,
+          "media_count": 4222,
+          "tweet_count": 16441
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-20T03:49:39.000Z",
+        "description": "🧊 / 打音游但不混圈 / @supernovaArcaea /  aoimsmi@outlook.com / 高中学段自由教师 / 雀魂 maimai arcaea 新手 / 🇬🇧 🇯🇵 / Discord 服务器 ⬇️ / @aoim31 / 原神 zzz 復帰勢 / 长期招收英日语生 / 接私信投稿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 14,
+                "username": "supernovaArcaea"
+              },
+              {
+                "end": 121,
+                "start": 114,
+                "username": "aoim31"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/Zfy3pmUCuB",
+                "end": 23,
+                "expanded_url": "https://discord.gg/Zfy3pmUCuB",
+                "start": 0,
+                "url": "https://t.co/eE8boRLny7"
+              }
+            ]
+          }
+        },
+        "id": "1902568136450424832",
+        "is_identity_verified": true,
+        "location": "杭州 / 温州 / 上海",
+        "most_recent_tweet_id": "2124858819704709591",
+        "name": "Aoi M",
+        "pinned_tweet_id": "2067301620720030139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1902568136450424832/1792763350",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113628750877528064/V_ewJ9nY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7498,
+          "following_count": 3635,
+          "like_count": 76818,
+          "listed_count": 25,
+          "media_count": 5042,
+          "tweet_count": 18834
+        },
+        "url": "https://t.co/eE8boRLny7",
+        "username": "aoim33",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

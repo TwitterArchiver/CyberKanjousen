@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1918274202580467713",
+    "conversation_id": "2109536062192099687",
+    "created_at": "2026-10-12T08:27:12.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T09:27:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109561510767051088"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2272752564",
+          "start": 0,
+          "username": "Yoko_yosuka"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109561510767051088",
+    "in_reply_to_user_id": "2272752564",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109538860204228973",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yoko_yosuka 你只是怕了！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1918274202580467713",
+        "conversation_id": "2109536062192099687",
+        "created_at": "2026-10-12T08:27:12.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T09:27:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109561510767051088"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2272752564",
+              "start": 0,
+              "username": "Yoko_yosuka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109561510767051088",
+        "in_reply_to_user_id": "2272752564",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109538860204228973",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yoko_yosuka 你只是怕了！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2272752564",
+        "conversation_id": "2109536062192099687",
+        "created_at": "2026-10-12T06:57:12.000Z",
+        "display_text_range": [
+          16,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T07:57:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109538860204228973"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1918274202580467713",
+              "start": 0,
+              "username": "CyberKanjousen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109538860204228973",
+        "in_reply_to_user_id": "1918274202580467713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 292,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109536062192099687",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CyberKanjousen 根本没有这样的卡🫨"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | CN/EN/JP | まのさば好き | 友跨但永不翻车 | 想当猫猫\n日语号：@NihonKanjousen\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 88,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 65,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2109561510767051088",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1787143538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22573,
+          "following_count": 900,
+          "like_count": 37669,
+          "listed_count": 33,
+          "media_count": 3552,
+          "tweet_count": 14755
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-01-02T09:19:52.000Z",
+        "description": "Meta在職SDE｜個人開発😊\nポケモン廃人／アクナイ／エンドフィ\nUS CA在住\n元艦これ提督（平成30年 横須賀1月作戦 聯合1位）\n日本語・英語・スペイン語・中国語 OK",
+        "id": "2272752564",
+        "is_identity_verified": false,
+        "location": "Menlo Park, CA",
+        "most_recent_tweet_id": "2109560528557248518",
+        "name": "横たん",
+        "pinned_tweet_id": "968791346365415424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2272752564/1791137963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102177480719384576/dEhwomaN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 346,
+          "following_count": 1042,
+          "like_count": 27762,
+          "listed_count": 0,
+          "media_count": 71,
+          "tweet_count": 1228
+        },
+        "url": "",
+        "username": "Yoko_yosuka",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1918274202580467713",
+    "conversation_id": "2122639536484450419",
+    "created_at": "2026-11-17T11:01:41.000Z",
+    "display_text_range": [
+      15,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T12:01:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122646351624262088"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1311608169269923841",
+          "start": 0,
+          "username": "kemonomimiqwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122646351624262088",
+    "in_reply_to_user_id": "1311608169269923841",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122639536484450419",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kemonomimiqwq 😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2122639486110908416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXUhXcvbwAA3WMe.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2122639505249521664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXUhYkCb0AAYd6M.jpg",
+        "width": 1440
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2122639519707271169",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXUhZZ5bkAEMYH_.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1918274202580467713",
+        "conversation_id": "2122639536484450419",
+        "created_at": "2026-11-17T11:01:41.000Z",
+        "display_text_range": [
+          15,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T12:01:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122646351624262088"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1311608169269923841",
+              "start": 0,
+              "username": "kemonomimiqwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122646351624262088",
+        "in_reply_to_user_id": "1311608169269923841",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122639536484450419",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kemonomimiqwq 😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122639486110908416",
+            "3_2122639505249521664",
+            "3_2122639519707271169"
+          ]
+        },
+        "author_id": "1311608169269923841",
+        "conversation_id": "2122639536484450419",
+        "created_at": "2026-11-17T10:34:36.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T11:34:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122639536484450419"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0PalKd91xO",
+              "end": 42,
+              "expanded_url": "https://x.com/kemonomimiqwq/status/2122639536484450419/photo/1",
+              "media_key": "3_2122639486110908416",
+              "start": 19,
+              "url": "https://t.co/0PalKd91xO"
+            },
+            {
+              "display_url": "pic.x.com/0PalKd91xO",
+              "end": 42,
+              "expanded_url": "https://x.com/kemonomimiqwq/status/2122639536484450419/photo/2",
+              "media_key": "3_2122639505249521664",
+              "start": 19,
+              "url": "https://t.co/0PalKd91xO"
+            },
+            {
+              "display_url": "pic.x.com/0PalKd91xO",
+              "end": 42,
+              "expanded_url": "https://x.com/kemonomimiqwq/status/2122639536484450419/photo/3",
+              "media_key": "3_2122639519707271169",
+              "start": 19,
+              "url": "https://t.co/0PalKd91xO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122639536484450419",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122639486110908416"
+          },
+          {
+            "media_key": "3_2122639505249521664"
+          },
+          {
+            "media_key": "3_2122639519707271169"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 211,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "和朋友去拍照 结果他一直在打音游…… https://t.co/0PalKd91xO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 40,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 90,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 67,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 118,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 95,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2122646351624262088",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26098,
+          "following_count": 909,
+          "like_count": 39909,
+          "listed_count": 40,
+          "media_count": 4132,
+          "tweet_count": 16195
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-01T10:05:45.000Z",
+        "description": "希望和善良的大家成为很好的朋友呢",
+        "id": "1311608169269923841",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2122643615910678541",
+        "name": "神乐坂素桐",
+        "pinned_tweet_id": "2119343207284605329",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1311608169269923841/1740553468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050591608375300096/rN9OcqFJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8251,
+          "following_count": 830,
+          "like_count": 1926,
+          "listed_count": 10,
+          "media_count": 115,
+          "tweet_count": 1345
+        },
+        "url": "",
+        "username": "kemonomimiqwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

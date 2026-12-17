@@ -1,0 +1,389 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1918274202580467713",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900373098921986",
+          "name": "Gacha games"
+        }
+      }
+    ],
+    "conversation_id": "2104058634452005231",
+    "created_at": "2026-09-27T17:48:05.000Z",
+    "display_text_range": [
+      15,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-27T18:48:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104266842797916556"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1990633723885465602",
+          "start": 0,
+          "username": "bang_dream_on"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104266842797916556",
+    "in_reply_to_user_id": "1990633723885465602",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104058634452005231",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bang_dream_on ガチャを引こうとしたら、「接続エラー」が出てゲームを再起動したらスターが数十個減っていた。この不具合には今までに２回遭遇した😡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2104058634452005231",
+        "created_at": "2026-09-27T17:48:05.000Z",
+        "display_text_range": [
+          15,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T18:48:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104266842797916556"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1990633723885465602",
+              "start": 0,
+              "username": "bang_dream_on"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104266842797916556",
+        "in_reply_to_user_id": "1990633723885465602",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104058634452005231",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bang_dream_on ガチャを引こうとしたら、「接続エラー」が出てゲームを再起動したらスターが数十個減っていた。この不具合には今までに２回遭遇した😡"
+      },
+      {
+        "article": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 0,
+                "text": "バンドリ"
+              },
+              {
+                "end": 13,
+                "start": 6,
+                "text": "アワーノーツ"
+              }
+            ]
+          },
+          "plain_text": "いつも「バンドリ！アワーノーツ」をご利用いただき、ありがとうございます。\n\n現在発生しております「スターの所持数が正しく表示されない事象」につきまして、お客さまに多大なるご不安とご迷惑をおかけしておりますこと、深くお詫び申し上げます。\n現在、本不具合により、多くのお客さまの環境にて「所持しているスターが減ってしまったように見える」事象が確認されております。\n\n非常に広範囲においてご不安をおかけしてしまっている現状を重く受け止め、運営チームにて協議を重ねました。\n\nその結果、お客さまに少しでも懸念を抱えさせたまま、本作にとって初となるイベントを開始することは適切ではないと判断いたしました。\n\n万全の状態で、皆さまにお楽しみいただける環境を整えることを最優先とするため、誠に勝手ながらイベントおよびイベントガチャの開催を【延期】させていただきます。\n\n■開催延期となるイベント・ガチャ\n・イベント「アイの奔流 AtoZ」\n・ガチャ「ワタシが主役のサイバーナイトガチャ」\n※新たな開催期間(開始日時および終了日時)につきましては、決まり次第改めてご案内いたします。\n\n■不具合の修正と今後の対応について\n本不具合を根本的に解消し、安心してお遊びいただける環境をご用意するため、現在以下の内容を含む修正版アップデートの準備を進めております。\n\n【アップデート内容】\n1.  スター所持数の表示不具合の修正\n2.「スター履歴」機能の新規実装\n有償・無償スターそれぞれの「獲得履歴」と「消費履歴」を ゲーム内でご確認いただけるようになります。\n※本機能でご確認いただける履歴は、本アップデート以降のものが対象となります。\n※アップデート以前の履歴についてご不明な点などがございましたら、お手数ではございますが「メニュー」＞「サポート」＞「お問い合わせ」よりご連絡ください。\nこれにより、スター所持数の表示不具合が解消される見込みであるとともに、 今後はいつでもご自身の正確なスターの増減履歴をご確認いただけるようになります。\n\n現在、すでにApp StoreおよびGoogle Playへ本アップデートの審査を提出しております。 両ストアの審査が通過し次第、アップデートを実施し、イベントを開催させていただく予定です。\n\n■イベント延期に伴う対応について\nイベント開始をお待ちいただく間の対応として、以下の施策を実施いたします。\n以下2つのガチャの開催期間を【10月8日(木)23:59まで】再度延長いたします。\n・「リリース記念！MyGO!!!!!ピックアップガチャ」\n・「リリース記念！Ave Mujicaピックアップガチャ」\nイベント開始までの間に、バンドストーリー解放などにお役立ていただけるブーストドリンク×5」を全てのお客さまへ付与いたします。\n※「リリース記念！5日連続楽曲追加キャンペーン」につきましては、予定通り実施いたします。\n\n■一連の不具合およびイベント延期のお詫びについて\nスターの表示不具合や通信障害など一連の不具合により多くのお客さまを不安なお気持ちにさせてしまったこと、ならびに、初のイベントを楽しみにお待ちいただいていた皆さまのご期待を裏切る形となってしまったことへのお詫びとして、不具合修正のアップデート完了後、全てのお客さまへ【スター×2000】を配布させていただきます。\n\n改めて、大切なお客さまにご不便とご心配をおかけしておりますこと、心よりお詫び申し上げます。\n可能な限り安心できる状態で皆さまにイベントを楽しんでいただけるよう、運営・開発チーム一同、最優先で対応を進めてまいります。\n\nアップデートの実施およびイベント開始日時につきましては、速やかにご案内いたしますので、今しばらく続報をお待ちくださいますようお願い申し上げます。\n\n引き続き「バンドリ！アワーノーツ」をよろしくお願いいたします。\n#バンドリ #アワーノーツ",
+          "preview_text": "いつも「バンドリ！アワーノーツ」をご利用いただき、ありがとうございます。",
+          "title": "初のイベント「アイの奔流 AtoZ」および関連ガチャの開催延期と今後の対応について"
+        },
+        "attachments": {},
+        "author_id": "1990633723885465602",
+        "conversation_id": "2104058634452005231",
+        "created_at": "2026-09-27T04:00:44.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T05:00:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104058634452005231"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/article/2104…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/article/2104009234858024962",
+              "start": 0,
+              "status": 404,
+              "unwound_url": "https://x.com/i/article/2104009234858024962",
+              "url": "https://t.co/EhcNsbMwRz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104058634452005231",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 211,
+          "impression_count": 957266,
+          "like_count": 3489,
+          "quote_count": 548,
+          "reply_count": 54,
+          "retweet_count": 1145
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/EhcNsbMwRz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | CN/EN/JP | まのさば好き | 友跨但永不翻车 | 想当猫猫\n日语号：@NihonKanjousen\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 88,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 65,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2104266842797916556",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1787143538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040429111588605952/rKqVKsen_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21227,
+          "following_count": 894,
+          "like_count": 36844,
+          "listed_count": 32,
+          "media_count": 3320,
+          "tweet_count": 14253
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2082827306335371265/XeH4bms6_bigger.jpg",
+          "description": "バンドリ！ BanG Dream! 公式",
+          "url": "https://twitter.com/bang_dream_info",
+          "user_id": [
+            "3009772568"
+          ]
+        },
+        "created_at": "2025-11-18T04:11:15.000Z",
+        "description": "「バンドリ！アワーノーツ」の公式アカウントです。 #アワーノーツ の最新情報をお届けします。",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 32,
+                "start": 25,
+                "tag": "アワーノーツ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bang-dream-on.bushimo.jp",
+                "end": 23,
+                "expanded_url": "https://bang-dream-on.bushimo.jp/",
+                "start": 0,
+                "url": "https://t.co/L3fVZlg0qf"
+              }
+            ]
+          }
+        },
+        "id": "1990633723885465602",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104088928672534996",
+        "name": "バンドリ！アワーノーツ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1990633723885465602/1790248176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103079395107999744/ToaeVudE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 162750,
+          "following_count": 36,
+          "like_count": 0,
+          "listed_count": 349,
+          "media_count": 415,
+          "tweet_count": 624
+        },
+        "url": "https://t.co/L3fVZlg0qf",
+        "username": "bang_dream_on",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1918274202580467713",
+    "conversation_id": "2120828438743535792",
+    "created_at": "2026-11-12T14:42:34.000Z",
+    "display_text_range": [
+      17,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T15:42:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120890000069767434"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2006689826465263619",
+          "start": 0,
+          "username": "yosihideganbare"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120890000069767434",
+    "in_reply_to_user_id": "2006689826465263619",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120828438743535792",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yosihideganbare 首先两个都是美国 AI，不过中国人确实更会使用 AI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120828016196755457",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6x2BcaoAEW69n.jpg",
+        "width": 1536
+      },
+      {
+        "duration_ms": 252466,
+        "height": 1080,
+        "media_key": "13_2120828046802558976",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120828046802558976/img/3ZCzdGKARQWU5N-7.jpg",
+        "public_metrics": {
+          "view_count": 2126
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120828046802558976/pl/X1duFuQ0VKAjhlw0.m3u8?v=476"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120828046802558976/vid/avc1/1280x720/HjcaGh6ptdZXXjCs.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120828046802558976/vid/avc1/480x270/AYJiWkX6ryhQkBd1.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120828046802558976/vid/avc1/640x360/V0QLWgmSxd4CGd9i.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120828046802558976/vid/avc1/1920x1080/9x69g9aDMlfJj2eY.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1918274202580467713",
+        "conversation_id": "2120828438743535792",
+        "created_at": "2026-11-12T14:42:34.000Z",
+        "display_text_range": [
+          17,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T15:42:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120890000069767434"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2006689826465263619",
+              "start": 0,
+              "username": "yosihideganbare"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120890000069767434",
+        "in_reply_to_user_id": "2006689826465263619",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120828438743535792",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yosihideganbare 首先两个都是美国 AI，不过中国人确实更会使用 AI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120828016196755457",
+            "13_2120828046802558976"
+          ]
+        },
+        "author_id": "2006689826465263619",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2120828438743535792",
+        "created_at": "2026-11-12T10:37:57.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:37:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120828438743535792"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lURZem9DdG",
+              "end": 69,
+              "expanded_url": "https://x.com/yosihideganbare/status/2120828438743535792/video/1",
+              "media_key": "3_2120828016196755457",
+              "start": 46,
+              "url": "https://t.co/lURZem9DdG"
+            },
+            {
+              "display_url": "pic.x.com/lURZem9DdG",
+              "end": 69,
+              "expanded_url": "https://x.com/yosihideganbare/status/2120828438743535792/video/1",
+              "media_key": "13_2120828046802558976",
+              "start": 46,
+              "url": "https://t.co/lURZem9DdG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120828438743535792",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120828016196755457"
+          },
+          {
+            "media_key": "13_2120828046802558976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 4693,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "日本のAI生成技術　　　　　　中国のAI生成技術\n　　　　↓　　　　　　　　　　　　　　↓ https://t.co/lURZem9DdG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 40,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 90,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 67,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 118,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 95,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2120890000069767434",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25716,
+          "following_count": 910,
+          "like_count": 39465,
+          "listed_count": 40,
+          "media_count": 4062,
+          "tweet_count": 15987
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-01T11:42:45.000Z",
+        "description": "コンテンツクリエイター ファンDiscord鯖: https://t.co/w1OFGNMhZB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "dsc.gg/yosihide",
+                "end": 48,
+                "expanded_url": "http://dsc.gg/yosihide",
+                "start": 25,
+                "url": "https://t.co/w1OFGNMhZB"
+              }
+            ]
+          }
+        },
+        "id": "2006689826465263619",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120842966210318709",
+        "name": "ヨシヒデ",
+        "pinned_tweet_id": "2110274940738167291",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2006689826465263619/1771096037",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006694767145660419/wEJXk7H5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3420,
+          "following_count": 28,
+          "like_count": 2718,
+          "listed_count": 2,
+          "media_count": 71,
+          "tweet_count": 207
+        },
+        "url": "",
+        "username": "yosihideganbare",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

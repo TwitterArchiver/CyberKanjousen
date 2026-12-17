@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1918274202580467713",
+    "conversation_id": "2112466601660293552",
+    "created_at": "2026-10-20T16:24:18.000Z",
+    "display_text_range": [
+      15,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T17:24:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112580680026841478"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1902361650554138624",
+          "start": 0,
+          "username": "mlfkhf_BH6BMJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112580680026841478",
+    "in_reply_to_user_id": "1902361650554138624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112569478542495821",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mlfkhf_BH6BMJ Steam 在墙外，想管也管不了。\n而且现在 Steam 的商店页面似乎已经被墙了，環不开国际漫游都无法访问……"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1918274202580467713",
+        "conversation_id": "2112466601660293552",
+        "created_at": "2026-10-20T16:24:18.000Z",
+        "display_text_range": [
+          15,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T17:24:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112580680026841478"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1902361650554138624",
+              "start": 0,
+              "username": "mlfkhf_BH6BMJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112580680026841478",
+        "in_reply_to_user_id": "1902361650554138624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112569478542495821",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mlfkhf_BH6BMJ Steam 在墙外，想管也管不了。\n而且现在 Steam 的商店页面似乎已经被墙了，環不开国际漫游都无法访问……"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1902361650554138624",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1392988484256759811",
+              "name": "Steam"
+            }
+          },
+          {
+            "domain": {
+              "description": "A Video Game Publisher like 'Activision'",
+              "id": "78",
+              "name": "Video Game Publisher"
+            },
+            "entity": {
+              "description": "Valve Corporation",
+              "id": "988798454049652736",
+              "name": "Valve Corporation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Valve Corporation",
+              "id": "988798454049652736",
+              "name": "Valve Corporation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Publisher",
+              "id": "1070028312276127746",
+              "name": "Game development"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1392975566253424640",
+              "name": "Gaming retail"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1392988484256759811",
+              "name": "Steam"
+            }
+          }
+        ],
+        "conversation_id": "2112466601660293552",
+        "created_at": "2026-10-20T15:39:47.000Z",
+        "display_text_range": [
+          16,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T16:39:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112569478542495821"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1918274202580467713",
+              "start": 0,
+              "username": "CyberKanjousen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112569478542495821",
+        "in_reply_to_user_id": "1918274202580467713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 57,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112466601660293552",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CyberKanjousen 这不纯傻逼吗 啥时候发函valve crop.给steam也封禁了😄"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | CN/EN/JP | まのさば好き | 友跨但永不翻车 | 想当猫猫\n日语号：@NihonKanjousen\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 88,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 65,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2112580680026841478",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1787143538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23146,
+          "following_count": 908,
+          "like_count": 38189,
+          "listed_count": 36,
+          "media_count": 3698,
+          "tweet_count": 15106
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-19T14:09:04.000Z",
+        "description": "不善言辞 开心就好\nA high school student, a ham.\nYou can \"call\" me BH6BMJ.\n📡𝟻𝟶𝙼𝙷𝚣/𝟷𝟺𝟺𝙼𝙷𝚣/𝟺𝟹𝟶𝙼𝙷𝚣/🛰️Satellites📶 DX\n🇨🇳🇭🇰🇲🇴🇯🇵🏳️‍⚧️🏳️‍🌈",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "qrz.com/db/bh6bmj",
+                "end": 23,
+                "expanded_url": "http://qrz.com/db/bh6bmj",
+                "start": 0,
+                "url": "https://t.co/ucBSHU4AEN"
+              }
+            ]
+          }
+        },
+        "id": "1902361650554138624",
+        "is_identity_verified": false,
+        "location": "C:\\Users\\BH6BMJ",
+        "most_recent_tweet_id": "2112569478542495821",
+        "name": "🇨🇳命令方块好方 BH6BMJ",
+        "pinned_tweet_id": "1949161349415919889",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1902361650554138624/1787631058",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2022999370493517825/6XA_X6K__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 196,
+          "following_count": 509,
+          "like_count": 2470,
+          "listed_count": 0,
+          "media_count": 203,
+          "tweet_count": 2002
+        },
+        "url": "https://t.co/ucBSHU4AEN",
+        "username": "mlfkhf_BH6BMJ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

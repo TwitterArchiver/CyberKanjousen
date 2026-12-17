@@ -1,0 +1,599 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125547170640154624",
+        "3_2125547170669502464"
+      ]
+    },
+    "author_id": "1918274202580467713",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1620189216029163524",
+          "name": "ChatGPT"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2125547187153363063",
+    "created_at": "2026-11-25T11:08:34.000Z",
+    "display_text_range": [
+      0,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T12:08:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125547187153363063"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/2YGDvHsufl",
+          "end": 52,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2125547187153363063/photo/1",
+          "media_key": "3_2125547170640154624",
+          "start": 29,
+          "url": "https://t.co/2YGDvHsufl"
+        },
+        {
+          "display_url": "pic.x.com/2YGDvHsufl",
+          "end": 52,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2125547187153363063/photo/2",
+          "media_key": "3_2125547170669502464",
+          "start": 29,
+          "url": "https://t.co/2YGDvHsufl"
+        },
+        {
+          "display_url": "x.com/elonsam99/stat…",
+          "end": 76,
+          "expanded_url": "https://twitter.com/elonsam99/status/2124848061721854402",
+          "start": 53,
+          "url": "https://t.co/jcZuIjqoyn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125547187153363063",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125547170640154624"
+      },
+      {
+        "media_key": "3_2125547170669502464"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 3,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124848061721854402",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "以防你没见过这 93.82MB 的文档里究竟是什么东西： https://t.co/2YGDvHsufl https://t.co/jcZuIjqoyn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1728,
+        "media_key": "3_2125547170640154624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9149tX0AA1gcl.jpg",
+        "width": 869
+      },
+      {
+        "height": 1741,
+        "media_key": "3_2125547170669502464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX91490XoAAIe6y.jpg",
+        "width": 869
+      },
+      {
+        "height": 1119,
+        "media_key": "3_2124848053148688387",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXz6C-GboAMz5zu.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125547170640154624",
+            "3_2125547170669502464"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1620189216029163524",
+              "name": "ChatGPT"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2125547187153363063",
+        "created_at": "2026-11-25T11:08:34.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:08:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125547187153363063"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2YGDvHsufl",
+              "end": 52,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125547187153363063/photo/1",
+              "media_key": "3_2125547170640154624",
+              "start": 29,
+              "url": "https://t.co/2YGDvHsufl"
+            },
+            {
+              "display_url": "pic.x.com/2YGDvHsufl",
+              "end": 52,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125547187153363063/photo/2",
+              "media_key": "3_2125547170669502464",
+              "start": 29,
+              "url": "https://t.co/2YGDvHsufl"
+            },
+            {
+              "display_url": "x.com/elonsam99/stat…",
+              "end": 76,
+              "expanded_url": "https://twitter.com/elonsam99/status/2124848061721854402",
+              "start": 53,
+              "url": "https://t.co/jcZuIjqoyn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125547187153363063",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125547170640154624"
+          },
+          {
+            "media_key": "3_2125547170669502464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124848061721854402",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "以防你没见过这 93.82MB 的文档里究竟是什么东西： https://t.co/2YGDvHsufl https://t.co/jcZuIjqoyn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124848053148688387"
+          ]
+        },
+        "author_id": "1725561093253406722",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1620189216029163524",
+              "name": "ChatGPT"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2124848061721854402",
+        "created_at": "2026-11-23T12:50:30.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T13:50:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124848061721854402"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hcWHO9z3eE",
+              "end": 146,
+              "expanded_url": "https://x.com/Elonsam99/status/2124848061721854402/photo/1",
+              "media_key": "3_2124848053148688387",
+              "start": 123,
+              "url": "https://t.co/hcWHO9z3eE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124848061721854402",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124848053148688387"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 274,
+          "impression_count": 413020,
+          "like_count": 1769,
+          "quote_count": 14,
+          "reply_count": 205,
+          "retweet_count": 38
+        },
+        "reply_settings": "everyone",
+        "text": "已知是世界范围内大模型上下文工程能力最突出的Gemini1-2M、Claude 1M、ChatGPT 400k-1M\n\n逆天的小红书集美竟然可以写出93.82M的剧本丢给Deepseek，还想让它你一轮我一轮\n\n我是梁文锋，我会选择自首或者报警 https://t.co/hcWHO9z3eE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n订阅解锁好友位 + 更多废话\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 55,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 105,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 82,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 133,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 110,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2125547187153363063",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2122676140146118958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26725,
+          "following_count": 910,
+          "like_count": 40492,
+          "listed_count": 40,
+          "media_count": 4249,
+          "tweet_count": 16516
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-17T17:06:49.000Z",
+        "description": "AI爱好者｜段子手｜小生意研究员",
+        "id": "1725561093253406722",
+        "is_identity_verified": true,
+        "location": " ",
+        "most_recent_tweet_id": "2125546288699900142",
+        "name": "柴多多",
+        "pinned_tweet_id": "2124848061721854402",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1725561093253406722/1794549791",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109193553239003136/Q-fxqITp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3663,
+          "following_count": 3619,
+          "like_count": 1084,
+          "listed_count": 1,
+          "media_count": 108,
+          "tweet_count": 4491
+        },
+        "url": "",
+        "username": "Elonsam99",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

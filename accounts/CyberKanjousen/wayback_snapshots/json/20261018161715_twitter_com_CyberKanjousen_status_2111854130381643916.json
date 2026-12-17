@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1918274202580467713",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596706635776",
+          "name": "Retail industry"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "783350882985385984",
+          "name": "Home - Retail"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "Muji (無印良品)",
+          "id": "1038090874138152960",
+          "name": "Muji (無印良品)"
+        }
+      }
+    ],
+    "conversation_id": "2111806428230922487",
+    "created_at": "2026-10-18T16:17:15.000Z",
+    "display_text_range": [
+      16,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T17:17:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111854130381643916"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2017602010389090306",
+          "start": 0,
+          "username": "wudihao138hack"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111854130381643916",
+    "in_reply_to_user_id": "2017602010389090306",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111851341358436437",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wudihao138hack 谁家少爷开的安卓無印良品🤣"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596706635776",
+              "name": "Retail industry"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "783350882985385984",
+              "name": "Home - Retail"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Muji (無印良品)",
+              "id": "1038090874138152960",
+              "name": "Muji (無印良品)"
+            }
+          }
+        ],
+        "conversation_id": "2111806428230922487",
+        "created_at": "2026-10-18T16:17:15.000Z",
+        "display_text_range": [
+          16,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T17:17:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111854130381643916"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2017602010389090306",
+              "start": 0,
+              "username": "wudihao138hack"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111854130381643916",
+        "in_reply_to_user_id": "2017602010389090306",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111851341358436437",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wudihao138hack 谁家少爷开的安卓無印良品🤣"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2017602010389090306",
+        "conversation_id": "2111806428230922487",
+        "created_at": "2026-10-18T16:06:10.000Z",
+        "display_text_range": [
+          16,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T17:06:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111851341358436437"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1918274202580467713",
+              "start": 0,
+              "username": "CyberKanjousen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111851341358436437",
+        "in_reply_to_user_id": "1918274202580467713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "哈哈，这是第一例，第二例就是北京那个事件，那个更让人笑不活。MUJI那场官司也打输了:\n\n最高法院就第1561046号24类“无印良品”商标权无效宣告行政诉讼案，做出(2024)最高法行申7358号再审裁定书，驳回MUJI无印良品母公司株式会社良品计画（以下简称MUJI无印良品）的再审申请，维持了北京棉田第24类无印良品商标的合法有效注册状态。\n\n当时看到笑喷了， MUJI第二次打跨国官司又输了，失去简体标签😂😂😂"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 58,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111840825881633215",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CyberKanjousen 哈哈，这是第一例，第二例就是北京那个事件，那个更让人笑不活。MUJI那场官司也打输了:"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | CN/EN/JP | まのさば好き | 友跨但永不翻车 | 想当猫猫\n日语号：@NihonKanjousen\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 88,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 65,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2111854130381643916",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1787143538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22907,
+          "following_count": 904,
+          "like_count": 38092,
+          "listed_count": 36,
+          "media_count": 3662,
+          "tweet_count": 15025
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-31T14:13:43.000Z",
+        "description": "学生党一枚，啥都知道一点？集卡控一枚，懂点历史，日语N2水平（欢迎找我聊天呀，尽量解答哦😆\n開発者 | Python | C/C++ | フルスタックエンジニア",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "wu138di.dev",
+                "end": 23,
+                "expanded_url": "https://www.wu138di.dev",
+                "start": 0,
+                "url": "https://t.co/7fRYkKaCIu"
+              }
+            ]
+          }
+        },
+        "id": "2017602010389090306",
+        "is_identity_verified": false,
+        "location": "Hiroshima-shi Minami-ku, Hiros",
+        "most_recent_tweet_id": "2111852978462499115",
+        "name": "wu138di",
+        "pinned_tweet_id": "2109677769902985636",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2017602010389090306/1791791722",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2017602198495236097/W78G1PzW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 639,
+          "following_count": 578,
+          "like_count": 512,
+          "listed_count": 1,
+          "media_count": 106,
+          "tweet_count": 1017
+        },
+        "url": "https://t.co/7fRYkKaCIu",
+        "username": "wudihao138hack",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

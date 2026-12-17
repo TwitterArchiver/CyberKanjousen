@@ -1,0 +1,567 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1918274202580467713",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for New Years Eve for all years.",
+          "id": "1319305164751163393",
+          "name": "New Years Eve"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for the New Year's day for all years. ",
+          "id": "1457786335108816904",
+          "name": "New Year's day"
+        }
+      },
+      {
+        "domain": {
+          "description": "Holidays like Christmas or Halloween",
+          "id": "119",
+          "name": "Holiday"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for New Years Eve for all years.",
+          "id": "1319305164751163393",
+          "name": "New Years Eve"
+        }
+      },
+      {
+        "domain": {
+          "description": "Holidays like Christmas or Halloween",
+          "id": "119",
+          "name": "Holiday"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for the New Year's day for all years. ",
+          "id": "1457786335108816904",
+          "name": "New Year's day"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Holidays",
+          "id": "847548225712119808",
+          "name": "Holidays"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291095284756357120",
+          "name": "Cultural events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1296381531510849536",
+          "name": "New Years Eve\t"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for the New Year's day for all years. ",
+          "id": "1457786335108816904",
+          "name": "New Year's day"
+        }
+      }
+    ],
+    "conversation_id": "2131256664124948811",
+    "created_at": "2026-12-11T05:16:00.000Z",
+    "display_text_range": [
+      0,
+      142
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T06:16:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131256664124948811"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/pt3ras/status/…",
+          "end": 166,
+          "expanded_url": "https://twitter.com/pt3ras/status/2130967765175648551",
+          "start": 143,
+          "url": "https://t.co/GJWvqf2Uw2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131256664124948811",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "日本年贺状听上去就像中国的祝福消息。\n不过，前者是新年才发；后者是每逢中国传统节假日都要发，而且似乎是在微信普及后才兴起的，因为免费。\n\n我父母每逢节日都要给亲戚、员工、朋友等等发送祝福消息，一天下来他妈的能发几十条。\n\n父母让我也这样做，而且如果我用同一条消息群发，他们就会勃然大怒 ，说我「不懂人情世故」之类的废话。\n\n但是发送祝福消息真的很麻烦，而且它其实就是走个形式，没有任何实际意义。所以我长大脱离父母之后，就再也没有发过这样的祝福消息了。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130967765175648551",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "日本年贺状听上去就像中国的祝福消息。\n不过，前者是新年才发；后者是每逢中国传统节假日都要发，而且似乎是在微信普及后才兴起的，因为免费。\n\n我父母每逢节日都要给亲戚、员工、朋友等等发送祝福消息，一天下来他妈的能发几十条。\n\n父母让我也这样做，而且如果我用同一条消息群发，他们就会勃然大怒 https://t.co/GJWvqf2Uw2"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for New Years Eve for all years.",
+              "id": "1319305164751163393",
+              "name": "New Years Eve"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for the New Year's day for all years. ",
+              "id": "1457786335108816904",
+              "name": "New Year's day"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for New Years Eve for all years.",
+              "id": "1319305164751163393",
+              "name": "New Years Eve"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for the New Year's day for all years. ",
+              "id": "1457786335108816904",
+              "name": "New Year's day"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Holidays",
+              "id": "847548225712119808",
+              "name": "Holidays"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296381531510849536",
+              "name": "New Years Eve\t"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for the New Year's day for all years. ",
+              "id": "1457786335108816904",
+              "name": "New Year's day"
+            }
+          }
+        ],
+        "conversation_id": "2131256664124948811",
+        "created_at": "2026-12-11T05:16:00.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T06:16:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131256664124948811"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/pt3ras/status/…",
+              "end": 166,
+              "expanded_url": "https://twitter.com/pt3ras/status/2130967765175648551",
+              "start": 143,
+              "url": "https://t.co/GJWvqf2Uw2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131256664124948811",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "日本年贺状听上去就像中国的祝福消息。\n不过，前者是新年才发；后者是每逢中国传统节假日都要发，而且似乎是在微信普及后才兴起的，因为免费。\n\n我父母每逢节日都要给亲戚、员工、朋友等等发送祝福消息，一天下来他妈的能发几十条。\n\n父母让我也这样做，而且如果我用同一条消息群发，他们就会勃然大怒 ，说我「不懂人情世故」之类的废话。\n\n但是发送祝福消息真的很麻烦，而且它其实就是走个形式，没有任何实际意义。所以我长大脱离父母之后，就再也没有发过这样的祝福消息了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130967765175648551",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "日本年贺状听上去就像中国的祝福消息。\n不过，前者是新年才发；后者是每逢中国传统节假日都要发，而且似乎是在微信普及后才兴起的，因为免费。\n\n我父母每逢节日都要给亲戚、员工、朋友等等发送祝福消息，一天下来他妈的能发几十条。\n\n父母让我也这样做，而且如果我用同一条消息群发，他们就会勃然大怒 https://t.co/GJWvqf2Uw2"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1231509826783588352",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for New Years Eve for all years.",
+              "id": "1319305164751163393",
+              "name": "New Years Eve"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for the New Year's day for all years. ",
+              "id": "1457786335108816904",
+              "name": "New Year's day"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for New Years Eve for all years.",
+              "id": "1319305164751163393",
+              "name": "New Years Eve"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for the New Year's day for all years. ",
+              "id": "1457786335108816904",
+              "name": "New Year's day"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Holidays",
+              "id": "847548225712119808",
+              "name": "Holidays"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296381531510849536",
+              "name": "New Years Eve\t"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for the New Year's day for all years. ",
+              "id": "1457786335108816904",
+              "name": "New Year's day"
+            }
+          }
+        ],
+        "conversation_id": "2130967765175648551",
+        "created_at": "2026-12-10T10:08:01.000Z",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T11:08:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130967765175648551"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130967765175648551",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "年贺状，日本人自己也烦 🇯🇵\n\n每年 12 月，日本人要给亲戚、同事、老同学寄新年明信片，叫「年贺状」。一张 85 日元（约 0.5 美元，3.5 元人民币），以前一家寄上百张很平常。\n\n・地址要一张一张写。今年得在 12 月 27 日前投进邮筒，元旦那天才送得到\n・收到了自己没寄的人寄来的，要赶紧补一张回去\n・家里当年有人去世，11 月就得先寄一张通知，说今年不寄了\n・最多的那年全国发行了 44 亿多张，今年只有 5.6 亿张，剩八分之一\n\n这几年多了一种做法，在年贺状上加一句「明年起我就不寄了」。日语里专门有个词，叫「年賀状じまい」。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 8254,
+          "like_count": 20,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "年贺状，日本人自己也烦 🇯🇵\n\n每年 12 月，日本人要给亲戚、同事、老同学寄新年明信片，叫「年贺状」。一张 85 日元（约 0.5 美元，3.5 元人民币），以前一家寄上百张很平常。\n\n・地址要一张一张写。今年得在 12 月 27 日前投进邮筒，元旦那天才送得到\n・收到了自己没寄的人寄来的，要赶紧补一张回去"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n订阅解锁好友位 + 更多废话\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1CQC\n给我钱：https://t.co/OB4bJVjXDa\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 55,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 105,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 82,
+                "url": "https://t.co/OPEJHE1CQC"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 133,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 110,
+                "url": "https://t.co/OB4bJVjXDa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnLycZ"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2131256664124948811",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2122676140146118958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129616695346315264/LbDaBszm_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27498,
+          "following_count": 905,
+          "like_count": 41456,
+          "listed_count": 42,
+          "media_count": 4471,
+          "tweet_count": 17066
+        },
+        "url": "https://t.co/s9lflnLycZ",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-23T09:23:31.000Z",
+        "description": "在日生活｜用数据讲日本规则背后的故事\nYouTube「大頭鯊財經」｜YouTube「大頭鯊觀世界」｜\n日本生活规则解读・财经・每天更新\n日本の方へ：中国語ですが、自動翻訳で読めます。返信大歓迎です。",
+        "id": "1231509826783588352",
+        "is_identity_verified": true,
+        "location": "日本",
+        "most_recent_tweet_id": "2131255532233343119",
+        "name": "巨型大头鲨",
+        "pinned_tweet_id": "2131013316441243923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1231509826783588352/1795436233",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108886689393623040/DaVc6Rxp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3992,
+          "following_count": 4185,
+          "like_count": 19545,
+          "listed_count": 6,
+          "media_count": 806,
+          "tweet_count": 12042
+        },
+        "url": "",
+        "username": "PT3ras",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

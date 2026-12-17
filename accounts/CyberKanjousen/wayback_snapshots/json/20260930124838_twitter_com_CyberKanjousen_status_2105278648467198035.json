@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1918274202580467713",
+    "conversation_id": "2105196446752366604",
+    "created_at": "2026-09-30T12:48:38.000Z",
+    "display_text_range": [
+      8,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-30T13:48:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105278648467198035"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1439962362",
+          "start": 0,
+          "username": "mkpoli"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105278648467198035",
+    "in_reply_to_user_id": "1439962362",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105235913198702781",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mkpoli 如假包换的サイバー環状線😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1918274202580467713",
+        "conversation_id": "2105196446752366604",
+        "created_at": "2026-09-30T12:48:38.000Z",
+        "display_text_range": [
+          8,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T13:48:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105278648467198035"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1439962362",
+              "start": 0,
+              "username": "mkpoli"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105278648467198035",
+        "in_reply_to_user_id": "1439962362",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105235913198702781",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mkpoli 如假包换的サイバー環状線😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1439962362",
+        "conversation_id": "2105196446752366604",
+        "created_at": "2026-09-30T09:58:49.000Z",
+        "display_text_range": [
+          16,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T10:58:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105235913198702781"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1918274202580467713",
+              "start": 0,
+              "username": "CyberKanjousen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105235913198702781",
+        "in_reply_to_user_id": "1918274202580467713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1093,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105196446752366604",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CyberKanjousen 看了半天怎麼這麼像環狀線原來真的是環狀線（？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | CN/EN/JP | まのさば好き | 友跨但永不翻车 | 想当猫猫\n日语号：@NihonKanjousen\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 88,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 65,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2105278648467198035",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1787143538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21441,
+          "following_count": 893,
+          "like_count": 37020,
+          "listed_count": 33,
+          "media_count": 3370,
+          "tweet_count": 14372
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-05-19T02:27:44.000Z",
+        "description": "✨ばか // 言語好き // 喵？ // 日本語・日本手話・アイヌ語その他勉強中 // 開発者 // デザイン // 組版 // お絵かき // AI 関連 // 🌈クィア⚢ | 音楽垢 @_mkpoli 技術垢 @mkpoli_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 94,
+                "username": "_mkpoli"
+              },
+              {
+                "end": 115,
+                "start": 107,
+                "username": "mkpoli_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mkpo.li",
+                "end": 23,
+                "expanded_url": "https://mkpo.li/",
+                "start": 0,
+                "url": "https://t.co/shcoGT1F5m"
+              }
+            ]
+          }
+        },
+        "id": "1439962362",
+        "is_identity_verified": false,
+        "location": "城栄国 西幕保里",
+        "most_recent_tweet_id": "2105270116783186318",
+        "name": "♪ まくぽり ☆彡",
+        "pinned_tweet_id": "2049782221746340177",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1439962362/1777017253",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101986873510129664/FJj3Kp_U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3107,
+          "following_count": 2852,
+          "like_count": 122433,
+          "listed_count": 41,
+          "media_count": 2726,
+          "tweet_count": 29457
+        },
+        "url": "https://t.co/shcoGT1F5m",
+        "username": "mkpoli",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

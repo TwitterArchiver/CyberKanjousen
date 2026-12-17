@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1918274202580467713",
+    "conversation_id": "2129826490367766653",
+    "created_at": "2026-12-08T09:19:02.000Z",
+    "display_text_range": [
+      12,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T10:19:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130230664863850775"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1526940839833763843",
+          "start": 0,
+          "username": "wenjieHe20"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130230664863850775",
+    "in_reply_to_user_id": "1526940839833763843",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129826490367766653",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wenjieHe20 这就是我啊.jpg"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1918274202580467713",
+        "conversation_id": "2129826490367766653",
+        "created_at": "2026-12-08T09:19:02.000Z",
+        "display_text_range": [
+          12,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T10:19:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130230664863850775"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1526940839833763843",
+              "start": 0,
+              "username": "wenjieHe20"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130230664863850775",
+        "in_reply_to_user_id": "1526940839833763843",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129826490367766653",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wenjieHe20 这就是我啊.jpg"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1526940839833763843",
+        "conversation_id": "2129826490367766653",
+        "created_at": "2026-12-07T06:33:00.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T07:33:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129826490367766653"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129826490367766653",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 152,
+          "impression_count": 197315,
+          "like_count": 1624,
+          "quote_count": 7,
+          "reply_count": 139,
+          "retweet_count": 43
+        },
+        "reply_settings": "everyone",
+        "text": "说个事实\n\n不好意思伸手向父母要钱的孩子\n\n长大后是不会恋家的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n订阅解锁好友位 + 更多废话\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1CQC\n给我钱：https://t.co/OB4bJVjXDa\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 55,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 105,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 82,
+                "url": "https://t.co/OPEJHE1CQC"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 133,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 110,
+                "url": "https://t.co/OB4bJVjXDa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnLycZ"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2130230664863850775",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2122676140146118958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129616695346315264/LbDaBszm_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27367,
+          "following_count": 906,
+          "like_count": 41292,
+          "listed_count": 41,
+          "media_count": 4437,
+          "tweet_count": 16981
+        },
+        "url": "https://t.co/s9lflnLycZ",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-18T15:00:57.000Z",
+        "description": "世界是一个巨大的草台班子\n打工牛马🐮🐎的职场专区",
+        "id": "1526940839833763843",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130230482688462928",
+        "name": "草台班子",
+        "pinned_tweet_id": "2129820953899110650",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1526940839833763843/1791290752",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107451603381067777/BjwcLSiH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6196,
+          "following_count": 5500,
+          "like_count": 7219,
+          "listed_count": 2,
+          "media_count": 100,
+          "tweet_count": 28474
+        },
+        "url": "",
+        "username": "wenjieHe20",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

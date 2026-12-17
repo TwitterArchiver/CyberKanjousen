@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131437635126050816"
+      ]
+    },
+    "author_id": "1918274202580467713",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2131586336674947275",
+    "created_at": "2026-12-12T03:06:00.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T04:06:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131586336674947275"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/3eaeIogRE1",
+          "end": 162,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2131586336674947275/photo/1",
+          "media_key": "3_2131437635126050816",
+          "start": 139,
+          "url": "https://t.co/3eaeIogRE1"
+        },
+        {
+          "display_url": "x.com/charlottefzgld…",
+          "end": 186,
+          "expanded_url": "https://twitter.com/charlottefzgld/status/2131304283844804623",
+          "start": 163,
+          "url": "https://t.co/IuDeML7OB3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131586336674947275",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131437635126050816"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131304283844804623",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我看过很多类似的文案，讲女性的情绪如何被忽视，表达情绪如何被羞辱，如何被当作工具人，呼吁男性「关注身边女性的心理健康和情绪需求」\n\n但我却很少看到有人呼吁，女性应该学会体贴别人的情绪，学会勇敢学会表达爱意，学会提供情绪价值而不求回报，学会抛开功利心纯粹地和对方心怀善意地相处。 https://t.co/3eaeIogRE1 https://t.co/IuDeML7OB3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1850,
+        "media_key": "3_2131437635126050816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZRjPH6WQAAZWCx.jpg",
+        "width": 1302
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131437635126050816"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2131586336674947275",
+        "created_at": "2026-12-12T03:06:00.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T04:06:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131586336674947275"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3eaeIogRE1",
+              "end": 162,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2131586336674947275/photo/1",
+              "media_key": "3_2131437635126050816",
+              "start": 139,
+              "url": "https://t.co/3eaeIogRE1"
+            },
+            {
+              "display_url": "x.com/charlottefzgld…",
+              "end": 186,
+              "expanded_url": "https://twitter.com/charlottefzgld/status/2131304283844804623",
+              "start": 163,
+              "url": "https://t.co/IuDeML7OB3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131586336674947275",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131437635126050816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131304283844804623",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我看过很多类似的文案，讲女性的情绪如何被忽视，表达情绪如何被羞辱，如何被当作工具人，呼吁男性「关注身边女性的心理健康和情绪需求」\n\n但我却很少看到有人呼吁，女性应该学会体贴别人的情绪，学会勇敢学会表达爱意，学会提供情绪价值而不求回报，学会抛开功利心纯粹地和对方心怀善意地相处。 https://t.co/3eaeIogRE1 https://t.co/IuDeML7OB3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2112772401171755009",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2131304283844804623",
+        "created_at": "2026-12-11T08:25:13.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T09:25:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131304283844804623"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/XN947289/statu…",
+              "end": 160,
+              "expanded_url": "https://twitter.com/XN947289/status/2131052141267820549",
+              "start": 137,
+              "url": "https://t.co/lyfTHzAgFS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131304283844804623",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 58,
+          "impression_count": 25631,
+          "like_count": 639,
+          "quote_count": 19,
+          "reply_count": 33,
+          "retweet_count": 56
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131052141267820549",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "我看过很多类似的文案，讲男性的情绪如何被忽视，表达情绪如何被羞辱，如何被当作工具人，呼吁女性“关注身边男性的心理健康和情绪需求”，但我却很少看到有人呼吁，男性应该学会体贴别人的情绪，学会勇敢学会表达爱意，学会提供情绪价值而不求回报，学会抛开功利心纯粹地和对方心怀善意地相处 https://t.co/lyfTHzAgFS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n订阅解锁好友位 + 更多废话\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1CQC\n给我钱：https://t.co/OB4bJVjXDa\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 55,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 105,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 82,
+                "url": "https://t.co/OPEJHE1CQC"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 133,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 110,
+                "url": "https://t.co/OB4bJVjXDa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnLycZ"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2131586336674947275",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2122676140146118958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129616695346315264/LbDaBszm_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27611,
+          "following_count": 905,
+          "like_count": 41502,
+          "listed_count": 42,
+          "media_count": 4482,
+          "tweet_count": 17094
+        },
+        "url": "https://t.co/s9lflnLycZ",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-21T05:10:33.000Z",
+        "description": "很高兴见到你！我是夏洛特☺️ / 🏳️‍⚧️🏳️‍🌈 ⚢ / INFJ / 跨性别同类，性少数和ally全友好 / mili & 春卷饭 & 神圣放逐一生推 / 像素恐解 & 术力口同好uu欢迎互关 / 头像是女儿 / 看到我请提醒我去学法语\n\n你曾经对我说 做勇敢的女孩",
+        "id": "2112772401171755009",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131578065494966291",
+        "name": "Charlotte",
+        "pinned_tweet_id": "2128071997204922672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112772401171755009/1796826482",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123997819983822848/rVGwFmT2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 376,
+          "following_count": 291,
+          "like_count": 2528,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 969
+        },
+        "url": "",
+        "username": "Charlottefzgld",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

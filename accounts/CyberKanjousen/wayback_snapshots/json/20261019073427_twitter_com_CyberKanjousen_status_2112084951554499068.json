@@ -1,0 +1,471 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1918274202580467713",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1884286926779191296",
+          "name": "DeepSeek"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2112018398263832934",
+    "created_at": "2026-10-19T07:34:27.000Z",
+    "display_text_range": [
+      14,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T08:34:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112084951554499068"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1803131790590451712",
+          "start": 0,
+          "username": "whysored_fei"
+        },
+        {
+          "end": 28,
+          "id": "1714580962569588736",
+          "start": 16,
+          "username": "deepseek_ai"
+        },
+        {
+          "end": 45,
+          "id": "2067518374469640193",
+          "start": 29,
+          "username": "DeepSeekHarness"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112084951554499068",
+    "in_reply_to_user_id": "1803131790590451712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112068438688739790",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whysored_fei 😭\n@deepseek_ai @DeepSeekHarness 我们用户想要在 dsh 本体也看到这个🥺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1884286926779191296",
+              "name": "DeepSeek"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2112018398263832934",
+        "created_at": "2026-10-19T07:34:27.000Z",
+        "display_text_range": [
+          14,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T08:34:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112084951554499068"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1803131790590451712",
+              "start": 0,
+              "username": "whysored_fei"
+            },
+            {
+              "end": 28,
+              "id": "1714580962569588736",
+              "start": 16,
+              "username": "deepseek_ai"
+            },
+            {
+              "end": 45,
+              "id": "2067518374469640193",
+              "start": 29,
+              "username": "DeepSeekHarness"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112084951554499068",
+        "in_reply_to_user_id": "1803131790590451712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112068438688739790",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whysored_fei 😭\n@deepseek_ai @DeepSeekHarness 我们用户想要在 dsh 本体也看到这个🥺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1803131790590451712",
+        "conversation_id": "2112018398263832934",
+        "created_at": "2026-10-19T06:28:50.000Z",
+        "display_text_range": [
+          16,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T07:28:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112068438688739790"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1918274202580467713",
+              "start": 0,
+              "username": "CyberKanjousen"
+            }
+          ],
+          "urls": [
+            {
+              "description": "把 DSH Web 状态行换成 1063 条梗:打字机 + 炫彩渐变 + 弹幕 + 12 个主题词库包,设置页可视化编辑。 - 01Virex/dsh-status-rotator",
+              "display_url": "github.com/01Virex/dsh-st…",
+              "end": 53,
+              "expanded_url": "https://github.com/01Virex/dsh-status-rotator",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2111442019759648768/y_aTAYK0?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2111442019759648768/y_aTAYK0?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 30,
+              "status": 200,
+              "title": "GitHub - 01Virex/dsh-status-rotator: 把 DSH Web 状态行换成 1063 条梗:打字机 + 炫彩渐变 + 弹幕 + 12 个主题词库包,设置页可视化编辑。",
+              "unwound_url": "https://github.com/01Virex/dsh-status-rotator",
+              "url": "https://t.co/RcYhelqj5F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112068438688739790",
+        "in_reply_to_user_id": "1918274202580467713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1128,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112018398263832934",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CyberKanjousen 只有第四个来自官方，其余来自https://t.co/RcYhelqj5F"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | CN/EN/JP | まのさば好き | 友跨但永不翻车 | 想当猫猫\n日语号：@NihonKanjousen\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 88,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 65,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2112084951554499068",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1787143538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22964,
+          "following_count": 904,
+          "like_count": 38115,
+          "listed_count": 36,
+          "media_count": 3670,
+          "tweet_count": 15040
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-18T18:25:10.000Z",
+        "description": "何必从谎言里寻找真意，如果我们可以更直白些地，去恨与去爱。",
+        "id": "1803131790590451712",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112068438688739790",
+        "name": "绯",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092691645716434944/mT2I5ZA-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 65,
+          "like_count": 283,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 26
+        },
+        "url": "",
+        "username": "whysored_fei",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-18T09:55:45.000Z",
+        "description": "Unravel the mystery of AGI with curiosity. Answer the essential question with long-termism.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "deepseek.com",
+                "end": 23,
+                "expanded_url": "https://www.deepseek.com/",
+                "start": 0,
+                "url": "https://t.co/Un4k2rqn4o"
+              }
+            ]
+          }
+        },
+        "id": "1714580962569588736",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2111375653069259247",
+        "name": "DeepSeek",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1714580962569588736/1698208997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1717417613775757312/Uk1zNOj4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1165495,
+          "following_count": 1,
+          "like_count": 32,
+          "listed_count": 5856,
+          "media_count": 117,
+          "tweet_count": 188
+        },
+        "url": "https://t.co/Un4k2rqn4o",
+        "username": "deepseek_ai",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-18T08:07:33.000Z",
+        "description": "Everything is a plugin.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "deepseek.com/en/harness/?ut…",
+                "end": 23,
+                "expanded_url": "https://www.deepseek.com/en/harness/?utm_source=twitter&utm_medium=social",
+                "start": 0,
+                "url": "https://t.co/NYRdOv20il"
+              }
+            ]
+          }
+        },
+        "id": "2067518374469640193",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111376365497077958",
+        "name": "DeepSeek Harness",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2067518374469640193/1790669311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105141374123495424/_om7PZyR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35373,
+          "following_count": 2,
+          "like_count": 5,
+          "listed_count": 164,
+          "media_count": 0,
+          "tweet_count": 2
+        },
+        "url": "https://t.co/NYRdOv20il",
+        "username": "DeepSeekHarness",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
